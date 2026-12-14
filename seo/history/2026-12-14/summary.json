@@ -1,0 +1,30 @@
+{
+  "project": "inkup",
+  "date": "2026-12-14",
+  "dryRun": false,
+  "sources": {
+    "gsc": "error: Unexpected token '\u0019', \"\u0019 �HDU !?\u0000 �P�\" is not valid JSON",
+    "apify": "error: apify/google-search-scraper: 400 {\n  \"error\": {\n    \"type\": \"max-total-charge-usd-below-minimum\",\n    \"message\": \"Maximum cost per run is less than the allowed minimum of $0.50\"\n  }\n}"
+  },
+  "estimatedCostUsd": 0,
+  "notes": [
+    "gsc falló; el resto de fuentes sigue.",
+    "apify falló; el resto de fuentes sigue."
+  ],
+  "sitemap": {
+    "sitemaps": [
+      "https://inkup.io/sitemap.xml"
+    ],
+    "urls": 39
+  },
+  "budget": {
+    "monthlyUsd": 6,
+    "spentBeforeUsd": 0,
+    "plannedUsd": 1.719,
+    "breakdown": {
+      "serp": 0.108,
+      "geo": 0.22,
+      "volumes": 1.391
+    }
+  }
+}
