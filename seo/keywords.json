@@ -719,6 +719,28 @@
       "cpc": null,
       "trend": null,
       "note": "0 búsquedas medibles en ES, MX, AR y CO (nov 2026). Se trabaja en producto, redes y GEO, no con páginas. La guía de precio va con «cuanto cobra un tatuador». AR 0 · CO 0."
+    },
+    {
+      "kw": "que responder cuando te dicen hola",
+      "cluster": "whatsapp",
+      "url": "/blog/como-responder-a-hola-info",
+      "role": "watch",
+      "es": null,
+      "hisp": null,
+      "cpc": null,
+      "trend": null,
+      "note": "GSC 2026-11-15/12-12: ~33.000 impresiones de la página, CTR 0,3 %, posición 6,2 (consultas «hola una pregunta», «que responder cuando te dicen hola por chat»). Volumen sin medir. Propuesta pendiente: reescribir la description (no aplicada: la puerta pide medición completa)."
+    },
+    {
+      "kw": "respuestas rapidas en whatsapp",
+      "cluster": "whatsapp",
+      "url": "/blog/plantillas-respuestas-rapidas-whatsapp-business",
+      "role": "secondary",
+      "es": null,
+      "hisp": null,
+      "cpc": null,
+      "trend": null,
+      "note": "GSC 2026-11-15/12-12: «respuestas rápidas en whatsapp» 123 clics / 144 impr., posición 4,7; «respuestas rapidas whatsapp» 199 impr., 0 clics. Propuesta pendiente: reescribir la description (no aplicada: la puerta pide medición completa)."
     }
   ]
 }
