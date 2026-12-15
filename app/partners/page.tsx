@@ -1,8 +1,17 @@
+import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/seo"
 import { Header } from "@/components/header"
 import { PartnerSection } from "@/components/partner-section"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { ArrowRight, CheckCircle } from "lucide-react"
+
+export const metadata: Metadata = pageMetadata({
+  path: "/partners",
+  title: "Programa de partners de Inkup | Comisiones recurrentes",
+  description:
+    "Recomienda Inkup a tatuadores y estudios y gana comisiones recurrentes, con material de marketing y soporte para partners.",
+})
 
 export default function PartnersPage() {
   return (

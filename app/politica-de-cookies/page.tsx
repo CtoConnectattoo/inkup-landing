@@ -1,4 +1,13 @@
+import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/seo"
 import { Header } from "@/components/header"
+
+export const metadata: Metadata = pageMetadata({
+  path: "/politica-de-cookies",
+  title: "Política de privacidad y cookies | Inkup",
+  description:
+    "Cómo trata Inkup tus datos personales y qué cookies usa inkup.io: responsable, finalidades, base legal, plazos y cómo ejercer tus derechos.",
+})
 
 export default function PrivacyPolicyPage() {
   return (

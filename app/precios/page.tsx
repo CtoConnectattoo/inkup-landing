@@ -1,3 +1,5 @@
+import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/seo"
 import { PricingSection } from "@/components/pricing-section"
 import { ReviewSection } from "@/components/review-section"
 import { TestimonialVideos } from "@/components/testimonial-videos" // Added import for testimonial videos
@@ -5,12 +7,19 @@ import { Header } from "@/components/header"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { Footer } from "@/components/footer"
 
+export const metadata: Metadata = pageMetadata({
+  path: "/precios",
+  title: "Precios de Inkup para tatuadores, estudios y piercers",
+  description:
+    "Planes de Inkup para tatuadores, estudios y piercers: mensual o anual, 7 días de prueba y sin permanencia. Elige el que encaja con tu volumen de consultas.",
+})
+
 export default function PricingPage() {
   return (
     <div className="min-h-screen bg-white">
       <Header />
       <main className="pt-16">
-        <PricingSection />
+        <PricingSection titleAs="h1" />
         <ReviewSection />
 
         <section className="py-16 md:py-24 bg-white">

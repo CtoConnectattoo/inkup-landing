@@ -18,12 +18,12 @@ export function PartnerSection() {
             transition={{ duration: 0.5 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-4xl md:text-5xl font-bold tracking-tighter">
+            <h1 className="text-4xl md:text-5xl font-bold tracking-tighter">
               Bienvenido,{" "}
               <span className="bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
                 Partner
               </span>
-            </h2>
+            </h1>
             <h3 className="text-2xl font-semibold">Crezcamos juntos.</h3>
             <p className="text-xl text-muted-foreground">
               Ayuda a los negocios a prosperar con Inkup y gana comisiones recurrentes. Únete a nuestro programa de
