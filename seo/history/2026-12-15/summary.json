@@ -1,0 +1,167 @@
+{
+  "project": "inkup",
+  "date": "2026-12-15",
+  "dryRun": false,
+  "startedAt": "2026-12-15T20:33:54.986Z",
+  "maxMinutes": 25,
+  "sources": {
+    "gsc": "error: consulta a sc-domain:inkup.io: https://www.googleapis.com/webmasters/v3/sites/sc-domain%3Ainkup.io/searchAnalytics/query: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permission for site 'sc-domain:inkup.io'. See also: https://support.google.com/webmasters/answer",
+    "apify": "parcial: error; GEO perplexity (10 preguntas); volúmenes=ideas_es+ar+mx+co+es · fallaron geo.aiMode, geo.aiOverview, geo.chatGpt, serp"
+  },
+  "steps": {
+    "serp": "error: apify/google-search-scraper: la ejecución q8rD0qRSJqj4PV1GN terminó en ABORTED (Actor aborted. You've reached the maximum usage for your current billing cycle.)",
+    "geo.aiOverview": "error: apify/google-search-scraper: la ejecución FxjRq1EuKgsgyqGzW terminó en ABORTED (Actor aborted. You've reached the maximum usage for your current billing cycle.)",
+    "geo.aiMode": "error: apify/google-search-scraper: la ejecución GPb8VQAS7XwGjjtQV terminó en ABORTED (Actor aborted. You've reached the maximum usage for your current billing cycle.)",
+    "geo.chatGpt": "error: apify/google-search-scraper: la ejecución QTbWebFfp3rbqrUIB terminó en ABORTED (Actor aborted. You've reached the maximum usage for your current billing cycle.)",
+    "geo.perplexity": "ok: 10 resultados en 96 s",
+    "volumes.es": "ok: 50 resultados en 36 s",
+    "volumes.mx": "ok: 50 resultados en 22 s",
+    "volumes.ar": "ok: 50 resultados en 21 s",
+    "volumes.co": "ok: 50 resultados en 31 s",
+    "volumes.ideas_es": "ok: 100 resultados en 13 s",
+    "gsc.credencial": "ok (JSON legible)",
+    "gsc.token": "ok"
+  },
+  "apifyRuns": [
+    {
+      "step": "serp",
+      "actor": "apify/google-search-scraper",
+      "id": "q8rD0qRSJqj4PV1GN",
+      "status": "ABORTED",
+      "usd": 0.00005,
+      "seconds": 106,
+      "error": "apify/google-search-scraper: la ejecución q8rD0qRSJqj4PV1GN terminó en ABORTED (Actor aborted. You've reached the maximum usage for your current billing cycle.)"
+    },
+    {
+      "step": "geo.aiOverview",
+      "actor": "apify/google-search-scraper",
+      "id": "FxjRq1EuKgsgyqGzW",
+      "status": "ABORTED",
+      "usd": 0.00695,
+      "seconds": 106,
+      "error": "apify/google-search-scraper: la ejecución FxjRq1EuKgsgyqGzW terminó en ABORTED (Actor aborted. You've reached the maximum usage for your current billing cycle.)"
+    },
+    {
+      "step": "geo.aiMode",
+      "actor": "apify/google-search-scraper",
+      "id": "GPb8VQAS7XwGjjtQV",
+      "status": "ABORTED",
+      "usd": 0.024800000000000003,
+      "seconds": 106,
+      "error": "apify/google-search-scraper: la ejecución GPb8VQAS7XwGjjtQV terminó en ABORTED (Actor aborted. You've reached the maximum usage for your current billing cycle.)"
+    },
+    {
+      "step": "geo.chatGpt",
+      "actor": "apify/google-search-scraper",
+      "id": "QTbWebFfp3rbqrUIB",
+      "status": "ABORTED",
+      "usd": 0.006,
+      "seconds": 106,
+      "error": "apify/google-search-scraper: la ejecución QTbWebFfp3rbqrUIB terminó en ABORTED (Actor aborted. You've reached the maximum usage for your current billing cycle.)"
+    },
+    {
+      "step": "geo.perplexity",
+      "actor": "apify/google-search-scraper",
+      "id": "9AYcDTPN4mw42YJYc",
+      "status": "SUCCEEDED",
+      "usd": 0.09565,
+      "seconds": 96,
+      "items": 10
+    },
+    {
+      "step": "volumes.es",
+      "actor": "wrenfield-data/keyword-search-volume",
+      "id": "dcbeyzKKcNrgijToq",
+      "status": "SUCCEEDED",
+      "usd": 0.36219999999999997,
+      "seconds": 36,
+      "items": 50
+    },
+    {
+      "step": "volumes.mx",
+      "actor": "wrenfield-data/keyword-search-volume",
+      "id": "uX43p5IJC7HP8iUm9",
+      "status": "SUCCEEDED",
+      "usd": 0.3792,
+      "seconds": 22,
+      "items": 50
+    },
+    {
+      "step": "volumes.ar",
+      "actor": "wrenfield-data/keyword-search-volume",
+      "id": "GiroevJMFCxW3tsVg",
+      "status": "SUCCEEDED",
+      "usd": 0.3758,
+      "seconds": 21,
+      "items": 50
+    },
+    {
+      "step": "volumes.co",
+      "actor": "wrenfield-data/keyword-search-volume",
+      "id": "hXNa7AmjhCDkZLEGr",
+      "status": "SUCCEEDED",
+      "usd": 0.3758,
+      "seconds": 31,
+      "items": 50
+    },
+    {
+      "step": "volumes.ideas_es",
+      "actor": "wrenfield-data/keyword-search-volume",
+      "id": "uQ1AbIhb3ci8sxJc3",
+      "status": "SUCCEEDED",
+      "usd": 0,
+      "seconds": 13,
+      "items": 100
+    }
+  ],
+  "estimatedCostUsd": 2.485,
+  "costUsd": 1.626,
+  "notes": [
+    "gsc falló; el resto de fuentes sigue."
+  ],
+  "status": "parcial",
+  "problems": [
+    {
+      "source": "gsc",
+      "kind": "error",
+      "detail": "error: consulta a sc-domain:inkup.io: https://www.googleapis.com/webmasters/v3/sites/sc-domain%3Ainkup.io/searchAnalytics/query: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permission for site 'sc-domain:inkup.io'. See also: https://support.google.com/webmasters"
+    },
+    {
+      "source": "apify",
+      "kind": "parcial",
+      "detail": "parcial: error; GEO perplexity (10 preguntas); volúmenes=ideas_es+ar+mx+co+es · fallaron geo.aiMode, geo.aiOverview, geo.chatGpt, serp"
+    }
+  ],
+  "finished": true,
+  "seconds": 106,
+  "budget": {
+    "monthlyUsd": 6,
+    "spentBeforeUsd": 0,
+    "plannedUsd": 2.761,
+    "breakdown": {
+      "serp": 0.081,
+      "geo": 0.35,
+      "volumes": 2.33
+    }
+  },
+  "sitemap": {
+    "sitemaps": [
+      "https://inkup.io/sitemap.xml"
+    ],
+    "urls": 39
+  },
+  "gscVisibleProperties": [
+    "sc-domain:milkah.ai (siteRestrictedUser)",
+    "sc-domain:kalmaa.io (siteRestrictedUser)"
+  ],
+  "brand": {
+    "geoMentions": [
+      "aiOverview: cómo dar presupuesto de un tatuaje sin perder tiempo en mensajes",
+      "perplexitySearchResult: cómo dar presupuesto de un tatuaje sin perder tiempo en mensajes",
+      "perplexitySearchResult: cómo cotizar un tatuaje por WhatsApp",
+      "perplexitySearchResult: plantilla de respuesta automática de WhatsApp para tatuadores",
+      "perplexitySearchResult: qué preguntar a un cliente antes de dar precio de un tatuaje",
+      "perplexitySearchResult: cómo poner el link de WhatsApp en Instagram siendo tatuador"
+    ]
+  }
+}
