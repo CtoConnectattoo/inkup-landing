@@ -22,6 +22,17 @@ Un agente revisa cada semana cómo posiciona inkup.io en Google y en las respues
 | `history/AAAA-MM-DD/` | Datos brutos de cada semana (los escribe el colector). |
 | `reports/AAAA-MM-DD.md` | Informe semanal del agente. |
 
+## Agente semanal (reglas que antes iban en el prompt de la rutina)
+
+- Datos de producto, precios (siempre «+ IVA» y periodicidad), cifras y testimonios solo de la home de https://inkup.io; la página `/precios` está desactualizada y no es fuente.
+- Nada de Kalmaa: no uses claims, keywords, código ni datos de kalmaa.io. Las keywords marcadas en `keywords.json` como compartidas con Kalmaa no se empujan hasta que una persona decida el reparto: déjalo como un bloque `seo-decision` con id `inkup-reparto-kalmaa`.
+- Stack: Next.js 14. Compila con `npm ci && npm run build` (Node 20) y audita también en vivo con `--source live`.
+- Google Drive, solo lectura: contexto de Inkup.
+
+## Puerta (fusión automática)
+
+`.github/workflows/seo-gate.yml` ejecuta la puerta del kit (`bin/gate.mjs`) en cada PR de una rama `seo/`: compila la base y el PR, audita los dos y deja un comentario fijo con lo que haría y el estado `seo-gate`. Hoy está en **modo sombra** (`SEO_GATE_MODE: sombra`): no fusiona nada. En modo `activo` fusiona `seo:datos` al pasar, `seo:tecnico` con Vercel en verde y `seo:contenido` 48 h después si nadie pone la etiqueta `seo:veto`; `seo:decision` nunca. Reglas completas en el README del kit.
+
 ## En local
 
 Con el kit clonado junto a este repo:
