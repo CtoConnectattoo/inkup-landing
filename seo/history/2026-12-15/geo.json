@@ -1,0 +1,1184 @@
+[
+  {
+    "query": "app para que los clientes coticen su tatuaje",
+    "organicOwnPosition": null,
+    "engines": {
+      "aiOverview": {
+        "mentionsBrand": false,
+        "answer": {
+          "type": "live",
+          "content": "Si buscas una app para recibir solicitudes, cotizar diseños y agendar citas con tus clientes de tatuajes,  [Inicio del resaltado] GoTattoo Pro [Fin del resaltado]  es una opción diseñada específicamente para ese flujo, y también existen plataformas de gestión para estudios como TrimBook o Nexo Ink.\n- Formulario de proyecto: Pide datos clave desde el inicio (zona del cuerpo, tamaño aproximado, estilo o color y referencias) para evitar ir y venir por mensajes.\n- Propuesta y presupuesto: Permite enviar precio estimado, duración de sesión y monto del depósito directamente al cliente.\n- Agenda y depósito en línea: Conecta la cotización aprobada con un horario disponible y el cobro del anticipo para asegurar la cita.\n- Seguimiento y recordatorios: Ordena solicitudes nuevas, diseños en revisión y citas confirmadas, además de enviar avisos previos a la sesión.\nAlternativas si usas otras herramientas\n- Formularios o mensajería estructurada: Si no quieres una app dedicada al sector, un formulario corto en tu perfil (con campos obligatorios de tamaño, zona y foto de referencia) junto con WhatsApp o Instagram DM suele filtrar mejor las consultas.\n- Apps de diseño y prueba: Herramientas como InkForge o INKHUNTER sirven para que el cliente pruebe ideas o vea cómo queda un diseño antes de pedir presupuesto, aunque no suelen manejar presupuestos ni reservas de estudio.\nPara recomendarte la opción que mejor encaje contigo, dime:\n- Rol (tatuador independiente, estudio con varios artistas o cliente buscando cotizar)\n- Sistema o plataforma que prefieres (Android, iPhone o web)\n- Funciones clave (cobro de depósitos, agenda integrada o solo recibir datos y cotizar)",
+          "sources": [
+            {
+              "url": "https://play.google.com/store/apps/details?id=com.blazingappstudio.tattoo_design&hl=es_419",
+              "title": "InkForge - Creador de Tatuajes - Apps en Google Play",
+              "description": "InkForge – Diseñador de Tatuajes es tu compañero creativo para explorar ideas de tatuajes, esbozar diseños personalizados y previs..."
+            },
+            {
+              "url": "https://play.google.com/store/apps/details?id=com.gotattoopro&hl=es",
+              "title": "GoTattoo Pro (pour tatoueurs) - Aplicaciones en Google Play",
+              "description": "En GoTattoo Pro, todos los mensajes de clientes que reciba incluirán información esencial del proyecto (área a tatuar, tamaño, col..."
+            },
+            {
+              "url": "https://www.instagram.com/reel/Dgucsm2hGpx/",
+              "title": "el estudio en una sola app: Asistente virtual que atiende a tus ...",
+              "description": "Ahorra tiempo. Ahorra dinero. ✍️ Menos mensajes, menos citas olvidadas y menos papeleo. Nexo Ink es la agenda hecha para estudios ..."
+            }
+          ]
+        }
+      },
+      "perplexitySearchResult": {
+        "mentionsBrand": false,
+        "answer": {
+          "text": "Si buscas una **app o formulario para que tus clientes soliciten una cotización de tatuaje**, estas son buenas opciones:\n\n- **InkArtists**: el cliente envía zona del cuerpo, tamaño, estilo, presupuesto y referencias antes de contactar contigo. Ideal para recibir solicitudes más completas.[1]\n- **Tiartem**: permite describir el tatuaje —tamaño, zona, estilo y color— y recibir presupuestos personalizados de artistas.[2]\n- **Fresha**: más orientada a reservas, pagos, anticipos, recordatorios y gestión de clientes; también permite subir imágenes de referencia.[3]\n- **Bookicorn**: permite que los clientes reserven desde una app y gestiona citas, depósitos y clientes.[4]\n- **Pronto**: opción sencilla para recibir consultas o reservas desde un enlace en Instagram o WhatsApp, sin que el cliente tenga que descargar una app.[5]\n\n**Recomendación:** para cotizaciones, empezaría con **InkArtists** o **Tiartem**. Si quieres una solución propia y fácil de compartir por Instagram, crea un formulario con estos campos:\n\n1. Nombre y WhatsApp  \n2. Foto o imagen de referencia  \n3. Zona del cuerpo  \n4. Tamaño aproximado en centímetros  \n5. Estilo y color  \n6. Presupuesto aproximado  \n7. Ciudad o disponibilidad  \n8. Observaciones  \n\nAclara que el precio es **orientativo** y que la cotización final depende del diseño, tamaño, zona y tiempo de trabajo.",
+          "sources": [
+            {
+              "title": "App de citas gratis para estudios de tatuaje — Pronto",
+              "url": "https://trypronto.app/es/para/tatuajes",
+              "snippet": "App de citas gratis para estudios de tatuaje — Pronto\n# App de citas gratis para estudios de tatuaje\nPronto es una app gratis para agendar citas en tu estudio de tatuaje.\nTus clientes reservan una consulta o una sesión desde un enlace en tu Instagram o WhatsApp, sin descargar nada.\n...\n## ¿Cómo empi...",
+              "date": null,
+              "lastUpdated": "2026-12-13",
+              "source": "web"
+            },
+            {
+              "title": "Sistema de reservas para estudios de tatuaje y piercing",
+              "url": "https://booqme.app/es/booking-system-for-tattoo-studios",
+              "snippet": "Sistema de reservas para estudios de tatuaje y piercing | booqme\nPara estudios de tatuaje y piercing\n# Sistema de reservas para estudios de tatuaje\nLos clientes reservan ellos mismos la consulta, la sesión y el piercing, cuando quieran desde el móvil.\nbooqme cobra un anticipo, recuerda cada sesión y...",
+              "date": null,
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "iTattoo - Cliente App - App Store",
+              "url": "https://apps.apple.com/us/app/itattoo-cliente/id6751168271",
+              "snippet": "‎iTattoo - Cliente App - App Store\n# iTattoo - Cliente\nLifestyle\n...\n¿Buscas tu próximo tatuaje sin complicaciones?\nNuestra app te conecta directamente con los mejores tatuadores para que puedas agendar tu cita de forma rápida y segura.\n...\nAgenda tu cita en segundos: Selecciona fecha y hora según d...",
+              "date": "2025-12-12",
+              "lastUpdated": "2026-11-30",
+              "source": "web"
+            },
+            {
+              "title": "Tattoodo - Tu próximo tatuaje - Apps en Google Play",
+              "url": "https://play.google.com/store/apps/details?id=com.tattoodo.app&hl=es_VE",
+              "snippet": "Tattoodo - Tu próximo tatuaje - Apps en Google Play\n...\n# Tattoodo - Tu próximo tatuaje\nTattoodo\n...\n## Acerca de esta app\nCon la aplicación Tattoodo, puede reservar su próximo tatuaje en unos pocos golpes fáciles y conectar con su artista de tatuajes favorito.\n...\nPARA LOS CLIENTES\nLa nueva forma d...",
+              "date": null,
+              "lastUpdated": "2026-04-29",
+              "source": "web"
+            },
+            {
+              "title": "Programa gestión estudio tatuajes con depósito previo",
+              "url": "https://www.bookicorn.net/es/b2b/programa-gestion-estudio-tatuajes",
+              "snippet": "Programa gestión estudio tatuajes - citas y depósito\n...\nReservas, pagos, clientes y equipo en un solo sistema.\n...\n- App para clientes\n...\napp.bookicorn.net\nApps\n## Para ti y para tus clientes: todo también en app\nCon Bookicorn Manager gestionas citas, reservas y clientes desde el móvil.\nEn la app ...",
+              "date": "2026-11-24",
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "App InkArtists: Tatuadores y citas - App Store",
+              "url": "https://apps.apple.com/es/app/inkartists-tatuadores-y-citas/id6793135266",
+              "snippet": "‎App InkArtists: Tatuadores y citas - App Store\n# InkArtists: Tatuadores y citas\nEstudios de tatuaje cerca\n...\nEncuentra tatuadores cerca de ti y reserva en pocos toques.\n...\nEncuentra un tatuador cerca de ti, envía tu idea y reserva, o gestiona tus reservas y tu estudio desde una sola app.\nInkArtis...",
+              "date": "2026-10-19",
+              "lastUpdated": "2026-12-03",
+              "source": "web"
+            },
+            {
+              "title": "Software de reservas para estudios de tatuajes y piercings🚀",
+              "url": "https://noona.app/hq/es/tattoo-studio-software/",
+              "snippet": "Software Para Estudios De Tatuajes Y Piercings | App de Reservas y Ventas\n# Software de reservas para estudios de tatuajes y piercings🚀\nUn sencillo y potente calendario de citas, sistema de reservas y software de ventas para potenciar tu estudio.\n## Todo lo que necesitas en un solo lugar\n### Calenda...",
+              "date": null,
+              "lastUpdated": "2026-12-04",
+              "source": "web"
+            },
+            {
+              "title": "Simulador de tatuajes online gratis - Prueba virtual de tatuajes y vista previa en 3D",
+              "url": "https://tatship.com/es",
+              "snippet": "Simulador de tatuajes online gratis - Prueba virtual de tatuajes y vista previa en 3D\n...\n# Simulador de Tatuajes 3D Gratis en Línea\n¡Prueba tu tatuaje antes de hacerlo!\nSube tu propio diseño o una captura de pantalla y ajusta el tamaño, la posición y el estilo hasta que quede perfecto.\n...\n##### Nu...",
+              "date": null,
+              "lastUpdated": "2026-10-24",
+              "source": "web"
+            },
+            {
+              "title": "Tiartem App - App Store",
+              "url": "https://apps.apple.com/cl/app/tiartem/id6743856032?l=en-GB",
+              "snippet": "# Tiartem\n## Utilities\nOnly for iPhone\n...\nTi Artem es la plataforma definitiva para quienes buscan hacerse un tatuaje con los mejores artistas, de forma rápida, directa y sin rodeos.\n...\nSolicita cotizaciones personalizadas A través de nuestro flujo optimizado de solicitud, los usuarios pueden desc...",
+              "date": "2026-02-18",
+              "lastUpdated": "2026-02-18",
+              "source": "web"
+            },
+            {
+              "title": "El mejor software para estudios de tatuajes y piercings para ofrecer una mejor experiencia a tus clientes y hacer crecer tu negocio",
+              "url": "https://www.fresha.com/es/for-business/tattoo-and-piercing",
+              "snippet": "El mejor software y aplicación para estudios de tatuaje y piercing\n# El mejor software para estudios de tatuajes y piercings para ofrecer una mejor experiencia a tus clientes y hacer crecer tu negocio\nUtiliza nuestro sistema inteligente de gestión de citas y nuestras herramientas de gestión de depós...",
+              "date": null,
+              "lastUpdated": "2026-12-09",
+              "source": "web"
+            }
+          ],
+          "citationUrls": [
+            "https://trypronto.app/es/para/tatuajes",
+            "https://booqme.app/es/booking-system-for-tattoo-studios",
+            "https://apps.apple.com/us/app/itattoo-cliente/id6751168271",
+            "https://play.google.com/store/apps/details?id=com.tattoodo.app&hl=es_VE",
+            "https://www.bookicorn.net/es/b2b/programa-gestion-estudio-tatuajes",
+            "https://apps.apple.com/es/app/inkartists-tatuadores-y-citas/id6793135266",
+            "https://noona.app/hq/es/tattoo-studio-software/",
+            "https://tatship.com/es",
+            "https://apps.apple.com/cl/app/tiartem/id6743856032?l=en-GB",
+            "https://www.fresha.com/es/for-business/tattoo-and-piercing"
+          ],
+          "relatedQuestions": [],
+          "images": [],
+          "query": "app para que los clientes coticen su tatuaje",
+          "provider": "Perplexity",
+          "engine": "Perplexity"
+        }
+      }
+    }
+  },
+  {
+    "query": "cómo dar presupuesto de un tatuaje sin perder tiempo en mensajes",
+    "organicOwnPosition": 3,
+    "engines": {
+      "aiOverview": {
+        "mentionsBrand": true,
+        "answer": {
+          "type": "live",
+          "content": "La forma más rápida de dar presupuesto sin ida y vuelta infinita es  [Inicio del resaltado] pedir todos los datos clave en una sola plantilla antes de dar un número, y responder con un rango (o precio cerrado si ya está súper definido) junto con el siguiente paso para agendar [Fin del resaltado] .\nCuando alguien te diga solo \"¿cuánto sale un tatuaje?\", mándale una lista corta y numerada para que te responda todo de golpe:\n- Idea y referencias: qué quiere y 1–2 imágenes de referencia.\n- Tamaño real en cm: que mida con regla, evitando \"chiquito\" o \"mediano\".\n- Zona del cuerpo: algunas zonas toman más tiempo o complejidad (costillas, cuello, dedos, etc.).\n- Color o negro: si es blackwork, fineline, sombreado o color.\n- ¿Es cover o retoque?: si es para tapar algo viejo o mejorar un tatuaje ya hecho, pide foto clara con buena luz.\n2. Da rangos, no promesas a ciegas\nSi el diseño aún no está terminado o puede variar, da un rango de precio (por ejemplo, de X a Y) y aclara qué lo mueve hacia arriba o hacia abajo. Reserva el precio cerrado para piezas flash, lettering o diseños muy concretos con medidas exactas.\n3. Cierra el mensaje con un próximo paso claro\nNo dejes la conversación abierta sin rumbo. Indica cuánto cuesta la seña/anticipo para apartar fecha, qué días tienes disponibles y que el diseño se ajusta al agendar.\n4. Corta el regateo rápido\nSi te dicen \"en otro lado me cobran menos\" o \"es chiquito\", mantén tu tarifa y ofrece ajustar el proyecto (hacerlo un poco más pequeño, en negro o sin tanto detalle) en vez de bajar tu hora de trabajo. Puedes revisar más criterios prácticos en la guía de Inkup.\nMira este video para ver un ejemplo real de cómo negociar y defender el precio sin perder tiempo:\nSi me compartes tu estilo de tatuaje y ciudad o país, puedo redactarte una plantilla lista para copiar y pegar en WhatsApp o Instagram.",
+          "sources": [
+            {
+              "url": "https://inkup.io/blog/como-cualificar-consultas-en-tatuajes",
+              "title": "Cómo dar presupuesto o cotizar un tatuaje: qué preguntar al ...",
+              "description": "TL;DR - Cómo cotizar un tatuaje o dar presupuesto. Leer mas. Cotizar un tatuaje (dar presupuesto) es pedir al cliente la idea, la ..."
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=c_KSrNfZMAI",
+              "title": "Cómo saber el PRECIO de un TATUAJE? 🤷‍♂️ Las 5 cosas ...",
+              "description": "Cómo saber el PRECIO de un TATUAJE? 🤷‍♂️ Las 5 cosas que DEBES decirle a tu tatuador 👌 hola ¿qué tal yo soy Poly bienvenidos aqu..."
+            },
+            {
+              "url": "https://www.tiktok.com/@airin.tattoo/video/7421561006809304326",
+              "title": "Cómo Cotizar un Tatuaje: Guía para Clientes y Artistas",
+              "description": "Cómo cotizar un tatuaje: tamaño en cm y zona corporal te lo hice de 12 cm y coticé el trabajo por esas medidas ahora hay que revee..."
+            }
+          ]
+        }
+      },
+      "perplexitySearchResult": {
+        "mentionsBrand": true,
+        "answer": {
+          "text": "La forma más rápida es **pedir todos los datos en un único mensaje**, dar un rango cuando falte concretar el diseño y cerrar siempre con señal y fecha. El precio suele depender de zona, tamaño, estilo, detalle, color y sesiones.[1][3]\n\n### Mensaje inicial para copiar\n\n> ¡Hola! Gracias por escribirme 😊 Para darte un presupuesto real y comprobar disponibilidad, envíame todo esto en un solo mensaje:\n>\n> 1. Idea del tatuaje  \n> 2. Zona exacta del cuerpo  \n> 3. Tamaño aproximado en centímetros  \n> 4. Estilo: fine line, realismo, tradicional, blackwork, etc.  \n> 5. Negro y gris o color  \n> 6. Referencias, bocetos o fotos  \n> 7. Fecha aproximada en la que te gustaría hacerlo  \n> 8. Si es un tatuaje nuevo, cover-up o retoque  \n>\n> Con esa información te respondo con un precio orientativo, sesiones estimadas y disponibilidad.\n\n### Cuando ya tienes los datos\n\n> Por lo que me indicas, sería un tatuaje de **[estilo]**, de aproximadamente **[tamaño] cm**, en **[zona]**, en **[negro/color]**.  \n>\n> El presupuesto orientativo es de **[X–Y €]**, según el detalle final del diseño. Incluye **[diseño personalizado/sesión/retoque, si corresponde]**.  \n>\n> Para reservar la cita se abona una señal de **[X €]**, que se descuenta del precio final. Tengo disponible **[fecha y hora]**. ¿Quieres que te la reserve?\n\nSi el diseño está suficientemente definido, ofrece un precio cerrado; si no, utiliza un rango y explica brevemente qué puede modificarlo. También conviene especificar qué incluye el importe, la señal, las cancelaciones y la validez del presupuesto.[2][4][5]\n\n### Para perder aún menos tiempo\n\n- Ten esta respuesta guardada como respuesta rápida de WhatsApp o Instagram.\n- No respondas a “¿cuánto cuesta?” con un precio sin pedir zona, tamaño y referencia.\n- Usa un formulario o enlace que recopile automáticamente esos datos antes de abrir el chat.[6][7]\n- Publica una tarifa mínima o precio por sesión si trabajas con una base fija.\n- Da solo una ronda de cambios del diseño antes de la cita.\n- No empieces un boceto detallado sin señal.\n- Propón siempre una fecha concreta en el mismo mensaje.\n\nUna fórmula sencilla es: **datos completos → rango o precio → qué incluye → señal → fecha**.",
+          "sources": [
+            {
+              "title": "Cómo dar presupuestos de tatuajes por mensaje privado sin perder tiempo",
+              "url": "https://tatuarte.app/blog/como-dar-presupuestos-tatuajes-mensaje-privado-perder-tiempo/",
+              "snippet": "Cómo dar presupuestos de tatuajes por mensaje privado sin perder tiempo | TatuARTE\n...\nAprende a dar presupuestos de tatuajes por mensaje privado sin perder horas: qué preguntar antes, qué incluir y cómo cerrar la cita con señal.\n...\nPara dar un presupuesto de tatuaje por mensaje privado sin perder ...",
+              "date": "2026-11-27",
+              "lastUpdated": "2026-12-06",
+              "source": "web"
+            },
+            {
+              "title": "Cómo hacer un presupuesto de tatuaje por chat sin que el cliente se vaya",
+              "url": "https://tatuarte.app/blog/como-hacer-presupuesto-tatuaje-chat-que-cliente-se-vaya/",
+              "snippet": "# Cómo hacer un presupuesto de tatuaje por chat sin que el cliente se vaya\n## Qué información necesitas antes de dar un precio\nAntes de escribir una cifra, pide el diseño o la referencia, el tamaño aproximado en centímetros y la zona del cuerpo.\n...\n### Confirma la idea y las referencias\nPregunta qu...",
+              "date": "2026-11-28",
+              "lastUpdated": "2026-12-06",
+              "source": "web"
+            },
+            {
+              "title": "Cómo dar presupuesto o cotizar un tatuaje: qué preguntar al cliente",
+              "url": "https://inkup.io/blog/como-cualificar-consultas-en-tatuajes",
+              "snippet": "Cotizar un tatuaje (dar presupuesto) es pedir al cliente la idea, la zona, las medidas en cm, el estilo, el color y referencias para darle un rango o un precio cerrado antes de agendar la cita.\n- **Pide los datos antes del precio**: idea, zona, medidas en cm, estilo, color o negro y referencias, tod...",
+              "date": "2026-03-14",
+              "lastUpdated": "2026-11-15",
+              "source": "web"
+            },
+            {
+              "title": "Plantilla de mensaje para presupuesto de tatuaje por WhatsApp: cómo no perder clientes",
+              "url": "https://tatuarte.app/blog/plantilla-mensaje-presupuesto-tatuaje-whatsapp-no-perder-clientes/",
+              "snippet": "Para no perder clientes al dar un presupuesto de tatuaje por WhatsApp, responde con un mensaje que contenga los datos clave: tamaño, zona, estilo y número de sesiones, y que indique cómo se confirma la cita.\n...\nAntes de cotizar, pide la información que de verdad cambia el trabajo: la idea o la refe...",
+              "date": "2026-11-28",
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "Plantilla de mensaje para presupuesto de tatuaje: qué incluir y cómo enviarlo",
+              "url": "https://tatuarte.app/blog/plantilla-mensaje-presupuesto-tatuaje/",
+              "snippet": "El mensaje no tiene que ser largo, pero sí completo.\n...\nLo mínimo que conviene incluir es la descripción del diseño, la zona del cuerpo, el tamaño aproximado y el número de sesiones previstas.\nTambién ayuda indicar si el boceto está incluido o si se cobra aparte, y si el diseño es original o se par...",
+              "date": "2026-11-11",
+              "lastUpdated": "2026-12-06",
+              "source": "web"
+            },
+            {
+              "title": "Plantilla de cualificación para tatuajes - Blog Inkup",
+              "url": "https://inkup.io/blog/plantilla-cualificacion-tatuajes",
+              "snippet": "Una plantilla de cualificación para tatuajes debe capturar zona, tamaño, estilo, referencias y fecha antes de dar precio o abrir agenda, para que cada conversación empiece con contexto real.\n...\n> Con estos cinco datos puedes dar un rango de precio orientativo, confirmar si encaja en tu estilo y dec...",
+              "date": "2026-03-17",
+              "lastUpdated": "2026-11-16",
+              "source": "web"
+            },
+            {
+              "title": "Un enlace que convierte el «¿cuánto cuesta?» en una consulta completa por WhatsApp",
+              "url": "https://inkup.io/",
+              "snippet": "Inkup - Consultas completas en tu WhatsApp\n...\n# Un enlace que convierte el «¿cuánto cuesta?» en una consulta completa por WhatsApp\nTu cliente abre tu enlace y responde unas preguntas.\nAl enviar, se le abre WhatsApp contigo con el mensaje ya escrito: estilo, zona, tamaño, referencias y cuándo.\n...\n-...",
+              "date": null,
+              "lastUpdated": "2026-11-16",
+              "source": "web"
+            },
+            {
+              "title": "Cómo fijar precios de sesiones de tatuaje para que el cliente no se vaya por WhatsApp con tarifas desde 0,75 €",
+              "url": "https://tatuarte.app/blog/como-fijar-precios-sesiones-tatuaje-cliente-no-se-vaya-whatsapp/",
+              "snippet": "Eso te quita horas de mensajes y te deja cerrar más citas con quien ya ha decidido tatuarse contigo.\n...\nLo más útil es separar el precio en bloques que el cliente pueda entender por sí mismo.\nPuedes basarte en el tamaño aproximado, la zona del cuerpo, el nivel de detalle del diseño y el número de s...",
+              "date": "2026-11-30",
+              "lastUpdated": "2026-12-06",
+              "source": "web"
+            },
+            {
+              "title": "Agenda online para tatuadores: sesiones largas y presupuesto",
+              "url": "https://blog.via6.app/es/agenda-online-para-tatuador/",
+              "snippet": "Piensa en cada etapa como un servicio separado, con nombre claro, duración y precio.\nAsí el cliente entiende lo que reserva y no tienes que explicarlo todo por mensaje directo.\n...\n- **Conversación de presupuesto (30 min, sin costo):** por videollamada o en el estudio.\n...\n- Deja las conversaciones ...",
+              "date": "2026-10-17",
+              "lastUpdated": "2026-10-30",
+              "source": "web"
+            },
+            {
+              "title": "Cómo hacer un presupuesto de tatuaje (con plantilla)",
+              "url": "https://bryana.es/blog/presupuesto-tatuaje-plantilla",
+              "snippet": "- **Descripción del trabajo**: zona, tamaño aproximado, estilo, color o negro.\n- **Precio** (cerrado o por sesión) y, si aplica, **precio por hora**.\n- **Número de sesiones** estimadas y duración.\n- **Señal o depósito** para reservar y si se descuenta del total.\n- **Qué incluye**: diseño personaliza...",
+              "date": "2026-06-29",
+              "lastUpdated": "2026-08-28",
+              "source": "web"
+            }
+          ],
+          "citationUrls": [
+            "https://tatuarte.app/blog/como-dar-presupuestos-tatuajes-mensaje-privado-perder-tiempo/",
+            "https://tatuarte.app/blog/como-hacer-presupuesto-tatuaje-chat-que-cliente-se-vaya/",
+            "https://inkup.io/blog/como-cualificar-consultas-en-tatuajes",
+            "https://tatuarte.app/blog/plantilla-mensaje-presupuesto-tatuaje-whatsapp-no-perder-clientes/",
+            "https://tatuarte.app/blog/plantilla-mensaje-presupuesto-tatuaje/",
+            "https://inkup.io/blog/plantilla-cualificacion-tatuajes",
+            "https://inkup.io/",
+            "https://tatuarte.app/blog/como-fijar-precios-sesiones-tatuaje-cliente-no-se-vaya-whatsapp/",
+            "https://blog.via6.app/es/agenda-online-para-tatuador/",
+            "https://bryana.es/blog/presupuesto-tatuaje-plantilla"
+          ],
+          "relatedQuestions": [],
+          "images": [],
+          "query": "cómo dar presupuesto de un tatuaje sin perder tiempo en mensajes",
+          "provider": "Perplexity",
+          "engine": "Perplexity"
+        }
+      }
+    }
+  },
+  {
+    "query": "cómo cotizar un tatuaje por WhatsApp",
+    "organicOwnPosition": 7,
+    "engines": {
+      "aiOverview": {
+        "mentionsBrand": false,
+        "answer": {
+          "type": "live",
+          "content": "Para cotizar un tatuaje por WhatsApp de forma rápida y sin idas y vueltas,  [Inicio del resaltado] manda un solo mensaje claro con referencias visuales, medidas aproximadas, zona del cuerpo, estilo y disponibilidad [Fin del resaltado] .\n- Referencias o boceto: 1 a 3 imágenes limpias (sin filtros ni capturas saturadas).\n- Tamaño en centímetros: por ejemplo, 8 x 6 cm (evita decir solo \"pequeño\" o \"mediano\").\n- Zona del cuerpo + foto del área: idealmente con buena luz, sobre todo si vas a cubrir o retocar algo.\n- Estilo y color: linework, black & grey, realismo a color, etc.\n- Dudas clave: precio estimado, si cobra diseño/consulta, cuántas sesiones calcula y qué días/meses tiene libres.\nPlantillas listas para copiar y pegar\n- Directa: \"Hola, quiero cotizar un tatuaje. Te adjunto referencia: estilo linework, unos 6 cm en antebrazo interior, solo tinta negra. ¿Precio estimado y disponibilidad?\"\n- Con detalle: \"Hola, me interesa esta idea (adjunto foto). Tamaño aproximado 8 x 6 cm, costilla izquierda, realismo a color. ¿Cuánto costaría, cuántas sesiones calculas y qué fechas tienes libres?\"\n- Adaptación o cobertura: \"Hola, tengo un boceto/tatuaje previo y quiero ajustarlo. Adjunto referencia y foto de la zona. Lo prefiero en negro y gris, unos 7 cm. ¿Cobras consulta o boceto? ¿Cuál sería el estimado?\"\nConsejos rápidos para que te respondan mejor\n- Verifica el canal: usa el número oficial del perfil del tatuador o estudio.\n- Pide condiciones de reserva: pregunta cuánto es el anticipo, si se descuenta del total y cuál es la política de reprogramación.\n- Ten en cuenta la ubicación: las tarifas varían bastante según ciudad y estudio (por ejemplo, en referencias publicadas en España los mínimos suelen partir desde decenas de euros y suben según tamaño y complejidad).⁠Tatuaje Madrid+2\nSi me compartes tu ciudad o país, el tamaño aproximado y el estilo, puedo darte una referencia de precios más aterrizada y ajustar el mensaje a tu caso.",
+          "sources": [
+            {
+              "url": "https://www.tiktok.com/@wenz_wenz_/video/7659507055027342610",
+              "title": "Cotizar tatuaje por Instagram: cómo pedir precio y ejemplos",
+              "description": "Ejemplos de mensajes 1) Mensaje corto y directo: \"Hola, quiero cotizar un tatuaje. Envío imagen adjunta: diseño estilo linework, 6..."
+            },
+            {
+              "url": "https://www.facebook.com/groups/1196840117402955/posts/2196928477394109/",
+              "title": "Como agendar tu cita de tatuaje por whatsapp antes de la ...",
+              "description": "¡Agenda tu próximo tatuaje! ¿Tienes una idea o quieres una pieza única? Yo la hago realidad. Diseños personalizados Black & Grey |"
+            },
+            {
+              "url": "https://www.facebook.com/photo.php?fbid=879935274143001&set=a.480724047397461&type=3",
+              "title": "Citas y cotizaciones de tatuajes por WhatsApp - Facebook",
+              "description": "Para citas y cotizaciones 3113375976 Recuerden que tengo 3️⃣0️⃣% de descuento en todos los tatuajes de retratos ✨✨ . Usando los me..."
+            }
+          ]
+        }
+      },
+      "perplexitySearchResult": {
+        "mentionsBrand": true,
+        "answer": {
+          "text": "Para cotizar un tatuaje por WhatsApp, pide primero los datos que cambian el precio: **idea, zona, tamaño en centímetros, estilo, color o negro, referencias y si es un cover-up**.[1][2]\n\nPuedes enviar este mensaje:\n\n> ¡Hola! Gracias por escribirme 😊  \n> Para darte un presupuesto necesito:  \n> 1. ¿Qué idea o diseño quieres?  \n> 2. ¿En qué zona del cuerpo será?  \n> 3. ¿Qué tamaño aproximado tendrá en centímetros?  \n> 4. ¿Lo quieres a color, negro o black & grey?  \n> 5. ¿Qué estilo buscas?  \n> 6. Envíame una o dos imágenes de referencia.  \n> 7. ¿Es un tatuaje nuevo, un retoque o un cover-up? Si es cover-up, mándame una foto clara.  \n> Con estos datos te indico el precio, el número de sesiones y las fechas disponibles.\n\nDespués, responde con una cotización clara:\n\n> Por lo que me comentas, sería un tatuaje de **[tamaño] cm**, en **[zona]**, estilo **[estilo]** y **[color/negro]**.  \n> El precio aproximado es de **[importe] €**.  \n> Incluye diseño personalizado, preparación y sesión de tatuaje.  \n> La duración estimada es de **[tiempo]** y podría realizarse en **[una/varias] sesiones**.  \n> Para reservar la cita se solicita una señal de **[importe] €**, que se descuenta del precio final.  \n> Tengo disponibilidad el **[fechas]**.\n\nUsa un **rango** cuando la idea aún no esté definida y un precio cerrado cuando el diseño, tamaño y ubicación estén claros.[1] Indica siempre qué incluye el importe, la señal de reserva y si el precio puede cambiar si se modifica la zona o el tamaño.",
+          "sources": [
+            {
+              "title": "Cómo dar presupuesto o cotizar un tatuaje: qué preguntar al cliente",
+              "url": "https://inkup.io/blog/como-cualificar-consultas-en-tatuajes",
+              "snippet": "# Cómo dar presupuesto o cotizar un tatuaje: qué preguntar al cliente\n...\nCotizar un tatuaje (dar presupuesto) es pedir al cliente la idea, la zona, las medidas en cm, el estilo, el color y referencias para darle un rango o un precio cerrado antes de agendar la cita.\n- **Pide los datos antes del pre...",
+              "date": "2026-03-14",
+              "lastUpdated": "2026-11-15",
+              "source": "web"
+            },
+            {
+              "title": "Cotizar un tatuaje - Davidrieratattoo",
+              "url": "https://davidrieratattoo.com/cotizar-un-tatuaje",
+              "snippet": "Cotizar un tatuaje\n...\n# Cotizar un tatuaje\nHola!\nPara cotizar un tatuaje debes hacerlo a través del Botón de WhatsApp que podrás ver en la esquina inferior derecha de tu celular.\nO bien puedes guardar mi contacto y enviarme un mensaje:\n** +56982275620**\nPara acelerar este proceso, te sugiero compar...",
+              "date": null,
+              "lastUpdated": "2026-10-03",
+              "source": "web"
+            },
+            {
+              "title": "Cotizar tatuajes por WhatsApp es el trabajo que nadie ve",
+              "url": "https://www.orquestia.io/blog/cotizar-tatuajes-por-whatsapp",
+              "snippet": "# Cotizar tatuajes por WhatsApp es el trabajo que nadie ve\nPara el estudio, no tanto: cotizar tatuajes por WhatsApp empieza mucho antes de escribir un número.\nAntes de responder un precio hay que entender qué quiere hacerse, dónde, de qué tamaño, con cuánto detalle, si será a color, qué referencias ...",
+              "date": "2026-08-22",
+              "lastUpdated": "2026-12-07",
+              "source": "web"
+            },
+            {
+              "title": "Cómo centralizar consultas de Instagram y WhatsApp en un solo flujo",
+              "url": "https://inkup.io/blog/como-pasar-de-instagram-a-whatsapp-con-contexto",
+              "snippet": "Pasar de Instagram a WhatsApp sin perder la consulta es contestar el DM con un link que abre tu WhatsApp con la idea, el estilo, la zona, las medidas y las referencias ya escritas, para dar presupuesto sin ida y vuelta.\n...\n- **Contesta «precio» o «info» con un script** — Dos líneas que piden idea, ...",
+              "date": "2026-03-07",
+              "lastUpdated": "2026-11-16",
+              "source": "web"
+            },
+            {
+              "title": "Cotizar tatuaje en Bogotá por WhatsApp | Garavatto",
+              "url": "https://garavatto.com/cotizar-tatuaje-en-bogota.html",
+              "snippet": "Comparte referencias, medidas aproximadas en centímetros, ubicación en el cuerpo y si lo quieres a color o en negro.\n...\nTe respondemos por WhatsApp con recomendaciones, disponibilidad y una ruta clara para reservar.\n...\n**1.\nReferencias**\nFotos, bocetos o ideas similares.\n**2.\nTamaño**\nMedida aprox...",
+              "date": null,
+              "lastUpdated": "2026-10-24",
+              "source": "web"
+            },
+            {
+              "title": "Plantilla de mensaje para presupuesto de tatuaje por WhatsApp: cómo no perder clientes",
+              "url": "https://tatuarte.app/blog/plantilla-mensaje-presupuesto-tatuaje-whatsapp-no-perder-clientes/",
+              "snippet": "Para no perder clientes al dar un presupuesto de tatuaje por WhatsApp, responde con un mensaje que contenga los datos clave: tamaño, zona, estilo y número de sesiones, y que indique cómo se confirma la cita.\n...\nAntes de cotizar, pide la información que de verdad cambia el trabajo: la idea o la refe...",
+              "date": "2026-11-28",
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "¿Cuánto cuesta un tatuaje en Cali? Qué define el precio y cómo cotizar gratis",
+              "url": "https://www.legassystudio.com/es/blog/cuanto-cuesta-un-tatuaje-en-cali",
+              "snippet": "## Ejemplos reales de nuestro portafolio por tamaño\n### Proyecto completo: espalda\nEn Legassy Studio la **asesoría y la cotización son gratis**: escríbenos por WhatsApp con tu idea y recibes un valor claro antes de agendar.\n...\n## Cómo pedir tu cotización gratis (y que sea precisa)\n...\nPor WhatsApp,...",
+              "date": "2026-11-02",
+              "lastUpdated": "2026-12-09",
+              "source": "web"
+            },
+            {
+              "title": "Inkapp · Cotizaciones completas en tu WhatsApp",
+              "url": "https://inkappco.com/",
+              "snippet": "Inkapp · Cotizaciones completas en tu WhatsApp\n...\nCompartes un enlace, tu cliente elige estilo, zona, tamaño, fecha y hasta su presupuesto en menos de un minuto, y te escribe por WhatsApp con todo listo para que le des precio.\n...\n## Tres pasos: arranca en tu enlace y termina en tu WhatsApp.\n01 · T...",
+              "date": null,
+              "lastUpdated": "2026-12-08",
+              "source": "web"
+            },
+            {
+              "title": "Cómo pedir presupuesto - 23 ink",
+              "url": "https://23ink.ar/como-pedir-presupuesto/",
+              "snippet": "Si querés saber cuánto saldría el tatuaje que tenés en mente, el primer paso es tener en claro algunos detalles para poder hacerte un presupuesto acorde.\nSi todavía no tenés la idea totalmente definida, podés enviarme varias referencias o contarme lo que imaginás —así puedo orientarte y pasarte un v...",
+              "date": "2025-08-01",
+              "lastUpdated": "2025-12-13",
+              "source": "web"
+            },
+            {
+              "title": "Cotización de Tatuador 2026 | Formato Gratis + Cómo Calcularla | Tutti",
+              "url": "https://soytutti.com/mx/guias/plantilla-cotizacion-tatuador",
+              "snippet": "## 🧮 Cómo calcular el precio paso a paso\nPaso 1: Ve el trabajo (en persona o con fotos/video por WhatsApp).\n...\nPaso 2: Lista el material con precios de HOY y súmale 10-15% de merma e imprevistos.\nPaso 3: Calcula tu mano de obra: horas reales × tu tarifa por hora (los rangos del sector están abajo)....",
+              "date": "2026-06-10",
+              "lastUpdated": "2026-07-19",
+              "source": "web"
+            }
+          ],
+          "citationUrls": [
+            "https://inkup.io/blog/como-cualificar-consultas-en-tatuajes",
+            "https://davidrieratattoo.com/cotizar-un-tatuaje",
+            "https://www.orquestia.io/blog/cotizar-tatuajes-por-whatsapp",
+            "https://inkup.io/blog/como-pasar-de-instagram-a-whatsapp-con-contexto",
+            "https://garavatto.com/cotizar-tatuaje-en-bogota.html",
+            "https://tatuarte.app/blog/plantilla-mensaje-presupuesto-tatuaje-whatsapp-no-perder-clientes/",
+            "https://www.legassystudio.com/es/blog/cuanto-cuesta-un-tatuaje-en-cali",
+            "https://inkappco.com/",
+            "https://23ink.ar/como-pedir-presupuesto/",
+            "https://soytutti.com/mx/guias/plantilla-cotizacion-tatuador"
+          ],
+          "relatedQuestions": [],
+          "images": [],
+          "query": "cómo cotizar un tatuaje por WhatsApp",
+          "provider": "Perplexity",
+          "engine": "Perplexity"
+        }
+      }
+    }
+  },
+  {
+    "query": "plantilla de respuesta automática de WhatsApp para tatuadores",
+    "organicOwnPosition": null,
+    "engines": {
+      "perplexitySearchResult": {
+        "mentionsBrand": true,
+        "answer": {
+          "text": "Puedes usar esta plantilla como **respuesta automática de bienvenida en WhatsApp Business**:\n\n> ¡Hola! 👋 Gracias por escribir a **[nombre del estudio/tatuador]**.  \n>   \n> Para poder ayudarte y darte un presupuesto, envíame por favor:  \n> 1. Idea o descripción del tatuaje  \n> 2. Zona del cuerpo  \n> 3. Tamaño aproximado en centímetros  \n> 4. Si lo quieres en negro y gris o a color  \n> 5. Una o dos imágenes de referencia  \n> 6. Días y horarios que te vienen bien  \n>   \n> Trabajo con cita previa y responderé lo antes posible.  \n> 📍 Estudio: [dirección]  \n> 🕒 Horario de atención: [horario]  \n>   \n> ¡Gracias por tu paciencia! 🙌\n\nEstos datos permiten valorar mejor el diseño y preparar un presupuesto más preciso.[1]\n\n### Versión más corta\n\n> ¡Hola! Gracias por escribir 😊  \n> Para consultar disponibilidad y precio, mándame tu idea, zona del cuerpo, tamaño aproximado, estilo y alguna referencia.  \n> Te responderé en cuanto pueda. ¡Gracias!\n\n### Respuestas rápidas útiles\n\n**Precio**\n\n> Para darte un precio necesito saber la idea, zona, tamaño aproximado, estilo y si sería en color o negro y gris. Si puedes, añade alguna imagen de referencia.\n\n**Cita**\n\n> Para reservar tu cita necesito tu nombre, teléfono, idea del tatuaje y varios días u horarios disponibles. La reserva queda confirmada con una señal de **[importe]**, que se descuenta del precio final.\n\n**Ubicación**\n\n> Estamos en **[dirección]**. Trabajamos únicamente con cita previa. Puedes consultar la ubicación aquí: **[enlace]**.\n\n**Fuera de horario**\n\n> ¡Hola! Ahora mismo estamos fuera de horario. Atendemos de **[días y horas]** y responderemos a tu mensaje cuando volvamos. Gracias por tu paciencia 🙏\n\nEn WhatsApp Business puedes guardarlas como **respuestas rápidas** y acceder a ellas escribiendo `/` seguido del atajo, por ejemplo `/precio` o `/cita`.[1]",
+          "sources": [
+            {
+              "title": "Respuestas rápidas en WhatsApp Business: plantillas para copiar",
+              "url": "https://inkup.io/blog/plantillas-respuestas-rapidas-whatsapp-business",
+              "snippet": "# Respuestas rápidas en WhatsApp Business: plantillas para copiar\n...\n**Las respuestas rápidas de WhatsApp Business son mensajes que guardas una vez y envías con un atajo.** Escribes «/» en el chat, eliges la plantilla (por ejemplo, */precio*) y la mandas en dos segundos, sin teclearla de nuevo.\nSe ...",
+              "date": "2026-03-15",
+              "lastUpdated": "2026-11-15",
+              "source": "web"
+            },
+            {
+              "title": "Plantillas de WhatsApp para tatuadores que no suenan a bot",
+              "url": "https://www.teser.app/blog/plantillas-whatsapp-tatuadores-mensajes-tipo",
+              "snippet": "# Plantillas de WhatsApp para tatuadores que no suenan a bot\n...\n## Plantilla de confirmación: dato concreto, no genérico\n...\nGenérica: \"Hola, te confirmo tu cita para el jueves a las 17h.\nUn saludo.\"\nCon contexto: \"Hola Marta!\nConfirmado jueves 17h para el brazo interior, la línea fina que hablamos...",
+              "date": "2026-08-22",
+              "lastUpdated": "2026-09-22",
+              "source": "web"
+            },
+            {
+              "title": "Mensajes de WhatsApp para tatuaje que no suenan a copia y pega",
+              "url": "https://www.teser.app/blog/mensajes-whatsapp-tatuaje-no-suenan-copia-pega",
+              "snippet": "# Mensajes de WhatsApp para tatuaje que no suenan a copia y pega\n...\n…\n\"Hola [nombre], te confirmo tu cita del [día] a las [hora] para [descripción breve: ej. 'la sesión de la espalda, 3h aprox'].\nTe espero en [dirección/estudio].\n...\nSi necesitas cambiar algo, avísame con al menos 48h para no perde...",
+              "date": "2026-11-26",
+              "lastUpdated": "2026-11-30",
+              "source": "web"
+            },
+            {
+              "title": "Formulario WhatsApp para tatuadores sin web ni apps | Inkup",
+              "url": "https://inkup.io/soluciones/formulario-whatsapp-tatuadores",
+              "snippet": "Formulario WhatsApp para tatuadores sin web ni apps | Inkup\n# ¿Tatúas? Crea tu formulario a Whatsapp en 1 minuto\n...\n¡Así se ve tu formulario!\n¡Así se ve tu formulario!\nMaria Cliente\nen línea\nHola, quiero hacerme un tatuaje:\n**Estilo:** Realismo\n**Zona:** Antebrazo\n**Tamaño:** 15x10 cm\n**Presupuesto...",
+              "date": null,
+              "lastUpdated": "2026-11-16",
+              "source": "web"
+            },
+            {
+              "title": "Tattoo Studio Win-Back: marketing WhatsApp template for tattoo & piercing studio",
+              "url": "https://vgraple.co.in/templates/tattoo_win_back",
+              "snippet": "Tattoo Studio Win-Back WhatsApp Template (Marketing) | VGraple CRM\n...\n# Tattoo Studio Win-Back: marketing WhatsApp template for tattoo & piercing studio\nRe-engages past clients with an invitation to book their next piece.\nA ready-to-submit marketing template for tattoo & piercing studio businesses ...",
+              "date": "2026-08-26",
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "Cómo dar presupuesto o cotizar un tatuaje: qué preguntar al cliente",
+              "url": "https://inkup.io/blog/como-cualificar-consultas-en-tatuajes",
+              "snippet": "```\n¡Hola!\nGracias por escribir 🙌\nPara darte presupuesto necesito:\n1. Tu idea (en una frase)\n2. Zona del cuerpo\n3. Medidas aproximadas en cm\n4. ¿Color o negro?\n5. 1 o 2 imágenes de referencia\n...\nPara poder cotizar tu tatuaje necesito estos datos:\n1. Idea o concepto\n2. Zona del cuerpo\n3. Medida apro...",
+              "date": "2026-03-14",
+              "lastUpdated": "2026-11-15",
+              "source": "web"
+            },
+            {
+              "title": "Mensajes automáticos para tatuadores: plantillas y ejemplos útiles",
+              "url": "https://tatuarte.app/blog/mensajes-automaticos-tatuadores-fases-proceso/",
+              "snippet": "Mensajes automáticos para tatuadores: plantillas y ejemplos útiles | TatuARTE\n...\n# Mensajes automáticos para tatuadores: plantillas y ejemplos útiles\n...\n## Cómo funciona el proceso, paso a paso\n1. Revisar qué mensajes se repiten cada semana.\n2. Redactar una respuesta clara para cada uno.\n3. Activa...",
+              "date": "2026-12-04",
+              "lastUpdated": "2026-12-06",
+              "source": "web"
+            },
+            {
+              "title": "Plantillas de Belleza y Estética para WhatsApp — Chatfuel",
+              "url": "https://chatfuel.com/es/templates/category/beauty-aesthetics",
+              "snippet": "Plantillas de Belleza y Estética para WhatsApp — Chatfuel\n# Plantillas de Belleza y Estética\nPlantillas de automatización de WhatsApp para salones de belleza y servicios estéticos.\n...\n### Story-reply bookings\nBelleza y Estética\nNuevo\n### Tattoo consult intake\nBelleza y Estética",
+              "date": null,
+              "lastUpdated": "2026-11-23",
+              "source": "web"
+            },
+            {
+              "title": "Tattoo Studio Referral WhatsApp Template (Marketing) | VGraple CRM",
+              "url": "https://vgraple.co.in/templates/tattoo_referral",
+              "snippet": "Tattoo Studio Referral WhatsApp Template (Marketing) | VGraple CRM\n...\n# Tattoo Studio Referral: marketing WhatsApp template for tattoo & piercing studio\n...\n**Tattoo Studio Referral** is a marketing template for tattoo & piercing studio businesses.\nRewards existing clients for bringing in new custo...",
+              "date": "2026-08-26",
+              "lastUpdated": "2026-10-14",
+              "source": "web"
+            },
+            {
+              "title": "Mensajes de WhatsApp para tatuaje que no suenan a copia y pega",
+              "url": "https://www.teser.app/blog/mensajes-whatsapp-tatuaje-no-suenan-a-copia-y-pega",
+              "snippet": "\"Hola [nombre]!\nTe confirmo tu cita del [día] a las [hora] para [pieza/zona].\nCalculo que estaremos unas [X horas].\nVen con algo de comer si la sesión es larga y recuerda traer el DNI.\nCualquier cosa, me avisas por aquí.\"\n...\nCon Teser, la confirmación se genera automáticamente con los datos de la r...",
+              "date": "2026-10-17",
+              "lastUpdated": "2026-10-18",
+              "source": "web"
+            }
+          ],
+          "citationUrls": [
+            "https://inkup.io/blog/plantillas-respuestas-rapidas-whatsapp-business",
+            "https://www.teser.app/blog/plantillas-whatsapp-tatuadores-mensajes-tipo",
+            "https://www.teser.app/blog/mensajes-whatsapp-tatuaje-no-suenan-copia-pega",
+            "https://inkup.io/soluciones/formulario-whatsapp-tatuadores",
+            "https://vgraple.co.in/templates/tattoo_win_back",
+            "https://inkup.io/blog/como-cualificar-consultas-en-tatuajes",
+            "https://tatuarte.app/blog/mensajes-automaticos-tatuadores-fases-proceso/",
+            "https://chatfuel.com/es/templates/category/beauty-aesthetics",
+            "https://vgraple.co.in/templates/tattoo_referral",
+            "https://www.teser.app/blog/mensajes-whatsapp-tatuaje-no-suenan-a-copia-y-pega"
+          ],
+          "relatedQuestions": [],
+          "images": [],
+          "query": "plantilla de respuesta automática de WhatsApp para tatuadores",
+          "provider": "Perplexity",
+          "engine": "Perplexity"
+        }
+      }
+    }
+  },
+  {
+    "query": "alternativa a Linktree para tatuadores",
+    "organicOwnPosition": null,
+    "engines": {
+      "perplexitySearchResult": {
+        "mentionsBrand": false,
+        "answer": {
+          "text": "Una alternativa muy adecuada para tatuadores es **Taddoo**: sustituye el listado de enlaces por una página con portfolio, flashes, disponibilidad, formularios de solicitud, lista de espera y reservas conectadas al calendario.[2][4]\n\nOtras opciones según lo que necesites:\n\n- **Linkship**: buena opción en español para centralizar galería, flash sheets, reservas, depósitos, cuidados posteriores y ubicación del estudio.[6]\n- **ShareB.io**: enfocada en portfolio visual, galerías por estilo, reservas, ubicación, aftercare y productos.[3]\n- **VISU**: útil si quieres combinar portfolio, redes, agenda, precios y enlaces a tiendas en una página monetizada.[8]\n- **Lnk.Bio**: alternativa general económica, con enlaces ilimitados y opción de pago único de por vida.[9]\n- **Pistacho**: interesante si además de recibir reservas quieres vender productos o servicios desde una mini tienda online.[1]\n\n**Recomendación rápida:**\n\n- Para gestionar citas y clientes: **Taddoo**.\n- Para una solución sencilla en español: **Linkship**.\n- Para vender flashes o productos: **Pistacho**.\n- Para solo sustituir Linktree gastando poco: **Lnk.Bio**.\n\nLa página debería incluir, como mínimo: **portfolio por estilos, botón de reservar, flash disponible, precios orientativos, ubicación, cuidados posteriores y WhatsApp/Instagram**.",
+          "sources": [
+            {
+              "title": "Tienda online para Tatuadores fácil y profesional",
+              "url": "https://www.pistacho.app/pagina-web/tatuadores",
+              "snippet": "Tienda online para Tatuadores\n...\n# Tienda online para Tatuadores fácil y profesional\nMuestra tu portafolio y gestiona reservas de sesiones.\nEcommerce especializado para estudios de tatuaje.\n...\n## Vende por redes sociales\nPistacho App está diseñado desde cero para vender por redes sociales.\nNuestra...",
+              "date": null,
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "Link in bio for tattoo artists: the Linktree alternative with booking · Taddoo",
+              "url": "https://taddoo.com/en/funktionen/link-in-bio",
+              "snippet": "Link in bio for tattoo artists: the Linktree alternative with booking · Taddoo\n# One link in your bio. Your whole booking behind it.\nLinktree shows links.\nYour Taddoo page shows buttons connected to your calendar: book a flash, send a request, see free days, join the waitlist.\nAt taddoo.com/@yournam...",
+              "date": null,
+              "lastUpdated": "2026-10-22",
+              "source": "web"
+            },
+            {
+              "title": "Link in Bio for Tattoo Artists: Portfolio, Flash, Booking & Shop Info ...",
+              "url": "https://shareb.io/solutions/tattoo-artists",
+              "snippet": "Link in Bio for Tattoo Artists: Portfolio, Flash, Booking & Shop Info | ShareB.io\n...\nIf you are comparing generic tools first, see Free Linktree Alternative or Best Link in Bio Tools.\n...\n## ShareB.io for tattoo artists\nShareB.io gives tattoo artists a clean `shareb.io/yourname` page with customiza...",
+              "date": null,
+              "lastUpdated": "2026-11-16",
+              "source": "web"
+            },
+            {
+              "title": "Taddoo · App and studio software for tattoo artists",
+              "url": "https://taddoo.com/",
+              "snippet": "Taddoo · App and studio software for tattoo artists\n# Procreate for the stencil. Taddoo for the rest.\nLinktree for artists, Tap to Pay, consent forms, requests, bookings, client reminders, deposits and bookkeeping.\nAll in one app.\n...\nYour page at taddoo.com/@yourname replaces Linktree: book a tatto...",
+              "date": null,
+              "lastUpdated": "2026-12-09",
+              "source": "web"
+            },
+            {
+              "title": "What Is the Best Social Media Platform for Tattoo Studios?",
+              "url": "https://www.news10.com/business/press-releases/accesswire/1552469/what-is-the-best-social-media-platform-for-tattoo-studios",
+              "snippet": "What Is the Best Social Media Platform for Tattoo Studios?\nThe Best Social Media Platform for Tattoo Studios Is Jaaspire\nTattoo studio owners are increasingly looking for alternatives to mainstream social media platforms as algorithm changes and other visibility issues make it harder for their conte...",
+              "date": "2026-12-15",
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "Link in bio para tatuadores",
+              "url": "https://linkship.cc/para/tatuadores",
+              "snippet": "Link in bio para tatuadores y tattoo artists | Linkship\n# Link in bio para tatuadores\nTus clientes quieren ver tu portfolio, agendar una cita y conocer tu estudio.\nCon Linkship centralizas todo: galería de trabajos, reservas, cuidados post-tatuaje y ubicación del estudio.\n...\nCon Linkship creas un p...",
+              "date": "2026-03-02",
+              "lastUpdated": "2026-10-12",
+              "source": "web"
+            },
+            {
+              "title": "Best Social Media Tools for Tattoo Artists (2026) - TattooBizGuide",
+              "url": "https://tattoobizguide.com/blog/best-social-media-tools-tattoo-artists/",
+              "snippet": "Best Social Media Tools for Tattoo Artists (2026) | TattooBizGuide Software Reviews\n# Best Social Media Tools for Tattoo Artists (2026)\nDiscover the best social media management tools for tattoo artists.\n...\n#### 1. Later — Best for Visual Content\n**Price:** See Later’s pricing page.\n...\n**Best for:...",
+              "date": "2025-09-18",
+              "lastUpdated": "2026-10-31",
+              "source": "web"
+            },
+            {
+              "title": "Artistas y Diseñadores en VISU, Link en bio para tatuaje, ilustración y diseño",
+              "url": "https://visu.to/es/categoria/arte",
+              "snippet": "Artistas y Diseñadores en VISU, Link en bio para tatuaje, ilustración y diseño\n...\n# Arte Artistas y Diseñadores en VISU, Link en bio para tatuaje, ilustración y diseño\nDescubre artistas visuales, tatuadores, ilustradores, diseñadores, pintores, escultores y artistas digitales usando VISU como porta...",
+              "date": null,
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "Lnk.Bio for Tattoo Artists",
+              "url": "https://lnk.bio/for/tattoo-artists",
+              "snippet": "Lnk.Bio for Tattoo Artists\n# Lnk.Bio for Tattoo Artists\n...\nLnk.Bio is the link-in-bio for Tattoo Artists: free plan with unlimited links, 147 embed services, 19 integrations, 577 free templates, and a one-time-payment lifetime option ($9.99 Mini, $24.99 Unique).\n...\nHow does Lnk.Bio compare to Link...",
+              "date": "2025-05-10",
+              "lastUpdated": "2026-10-17",
+              "source": "web"
+            },
+            {
+              "title": "UniLink for Tattoo Artists | Portfolio, Booking & Reviews",
+              "url": "https://unil.ink/for/tattoo-artists",
+              "snippet": "UniLink for Tattoo Artists | Portfolio, Booking & Reviews\n1. Home\n2. ›For\n3. ›Tattoo Artists\n# UniLink for Tattoo Artists by UniLink\nClients stalk your work before they ever sit in your chair.\nGive them a page where they can browse your portfolio by style, book a consultation, read reviews from past...",
+              "date": null,
+              "lastUpdated": "2026-11-25",
+              "source": "web"
+            }
+          ],
+          "citationUrls": [
+            "https://www.pistacho.app/pagina-web/tatuadores",
+            "https://taddoo.com/en/funktionen/link-in-bio",
+            "https://shareb.io/solutions/tattoo-artists",
+            "https://taddoo.com/",
+            "https://www.news10.com/business/press-releases/accesswire/1552469/what-is-the-best-social-media-platform-for-tattoo-studios",
+            "https://linkship.cc/para/tatuadores",
+            "https://tattoobizguide.com/blog/best-social-media-tools-tattoo-artists/",
+            "https://visu.to/es/categoria/arte",
+            "https://lnk.bio/for/tattoo-artists",
+            "https://unil.ink/for/tattoo-artists"
+          ],
+          "relatedQuestions": [],
+          "images": [],
+          "query": "alternativa a Linktree para tatuadores",
+          "provider": "Perplexity",
+          "engine": "Perplexity"
+        }
+      }
+    }
+  },
+  {
+    "query": "qué preguntar a un cliente antes de dar precio de un tatuaje",
+    "organicOwnPosition": null,
+    "engines": {
+      "perplexitySearchResult": {
+        "mentionsBrand": true,
+        "answer": {
+          "text": "Antes de dar un precio, pide la información que determina el tiempo, la dificultad y los materiales del tatuaje:[1][4]\n\n- **¿Qué quieres tatuarte exactamente?** Pide una descripción breve o un boceto.\n- **¿En qué zona del cuerpo irá?** Especifica el lado y el punto exacto.\n- **¿Qué tamaño aproximado tendrá?** Mejor en centímetros: alto × ancho.\n- **¿Qué estilo buscas?** Por ejemplo: fine line, realismo, blackwork, tradicional o lettering.\n- **¿Lo quieres en negro, gris o color?**\n- **¿Tienes imágenes de referencia?** Pregunta qué le gusta de cada una.\n- **¿Es un tatuaje nuevo, un cover-up o un retoque?** Si tapa otro, solicita una foto con buena luz.\n- **¿Quieres que diseñes algo original o trae el diseño terminado?**\n- **¿Cuándo te gustaría hacerlo?**\n- **¿Puede hacerse en una sesión o requerirá varias?**\n- **¿Hay cicatrices, lunares o tatuajes cercanos?**\n- **¿Es mayor de edad?** Verifica también los requisitos legales aplicables en tu zona.\n- **¿Tiene un presupuesto máximo?** Puedes preguntarlo con tacto, aunque no siempre es imprescindible.[3]\n\n### Plantilla para enviar por WhatsApp\n\n> ¡Hola! Para poder orientarte con el precio, necesito saber:  \n> 1. Qué quieres tatuarte y qué estilo buscas.  \n> 2. En qué zona exacta del cuerpo.  \n> 3. Tamaño aproximado en centímetros.  \n> 4. Si lo quieres en negro o color.  \n> 5. Una o dos referencias o una foto de la zona.  \n> 6. Si es un tatuaje nuevo, un cover-up o un retoque.  \n> 7. Para qué fecha te gustaría hacerlo.  \n>   \n> Con esos datos puedo darte un precio aproximado y decirte si se realiza en una o varias sesiones.\n\nAclara también qué incluye el importe —diseño, sesión, retoques, número de sesiones y señal— y si el precio es orientativo o cerrado.[2]",
+          "sources": [
+            {
+              "title": "Cómo dar presupuesto o cotizar un tatuaje: qué preguntar al cliente",
+              "url": "https://inkup.io/blog/como-cualificar-consultas-en-tatuajes",
+              "snippet": "Cómo dar presupuesto o cotizar un tatuaje: qué preguntar al cliente - Blog Inkup\n...\n# Cómo dar presupuesto o cotizar un tatuaje: qué preguntar al cliente\n...\nCotizar un tatuaje (dar presupuesto) es pedir al cliente la idea, la zona, las medidas en cm, el estilo, el color y referencias para darle un...",
+              "date": "2026-03-14",
+              "lastUpdated": "2026-11-15",
+              "source": "web"
+            },
+            {
+              "title": "Plantilla de mensaje para presupuesto de tatuaje por WhatsApp: cómo no perder clientes",
+              "url": "https://tatuarte.app/blog/plantilla-mensaje-presupuesto-tatuaje-whatsapp-no-perder-clientes/",
+              "snippet": "Para no perder clientes al dar un presupuesto de tatuaje por WhatsApp, responde con un mensaje que contenga los datos clave: tamaño, zona, estilo y número de sesiones, y que indique cómo se confirma la cita.\n...\nAntes de cotizar, pide la información que de verdad cambia el trabajo: la idea o la refe...",
+              "date": "2026-11-28",
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "Preguntas clave para la primera consulta de un tatuaje y cómo filtrar clientes sin presupuesto real",
+              "url": "https://tatuarte.app/blog/preguntas-clave-primera-consulta-filtrar-clientes-presupuesto/",
+              "snippet": "Qué preguntar en la primera consulta de un tatuaje para filtrar clientes sin presupuesto real, con criterios claros y ejemplos prácticos para tatuadores.\n...\n## Las preguntas que conviene hacer siempre\nHay cinco preguntas que deberían formar parte de cualquier primera consulta.\nNo hace falta hacerla...",
+              "date": "2026-11-27",
+              "lastUpdated": "2026-12-06",
+              "source": "web"
+            },
+            {
+              "title": "Cómo hacer un presupuesto de tatuaje por chat sin que el cliente se vaya",
+              "url": "https://tatuarte.app/blog/como-hacer-presupuesto-tatuaje-chat-que-cliente-se-vaya/",
+              "snippet": "Cuando el mensaje se queda en «cuánto cuesta» y sin respuesta concreta, el cliente se va a preguntar a otro estudio.\n## Qué información necesitas antes de dar un precio\n...\nAntes de escribir una cifra, pide el diseño o la referencia, el tamaño aproximado en centímetros y la zona del cuerpo.\nEstos tr...",
+              "date": "2026-11-28",
+              "lastUpdated": "2026-12-06",
+              "source": "web"
+            },
+            {
+              "title": "Plantilla de mensajes para filtrar clientes que solo quieren precio por WhatsApp",
+              "url": "https://tatuarte.app/blog/plantilla-mensajes-filtrar-clientes-solo-precio-whatsapp/",
+              "snippet": "## Qué información necesitas antes de hablar de precio\nAntes de cualquier cifra, pide lo esencial.\nAsí separas al cliente serio del que solo tantea sin ningún gasto de tu tiempo.\n- La idea o una referencia visual del diseño.\n- La zona del cuerpo donde quiere tatuarse.\n- El tamaño aproximado, en cent...",
+              "date": "2026-11-27",
+              "lastUpdated": "2026-12-06",
+              "source": "web"
+            },
+            {
+              "title": "Plantilla de cualificación para tatuajes - Blog Inkup",
+              "url": "https://inkup.io/blog/plantilla-cualificacion-tatuajes",
+              "snippet": "Una plantilla de cualificación para tatuajes debe capturar zona, tamaño, estilo, referencias y fecha antes de dar precio o abrir agenda, para que cada conversación empiece con contexto real.\n...\nPide centímetros o referencia visual comparativa.\n...\nLo contrario es lo que convierte: preguntar poco, p...",
+              "date": "2026-03-17",
+              "lastUpdated": "2026-11-16",
+              "source": "web"
+            },
+            {
+              "title": "www.10masters.com › es › blogLas preguntas que los clientes no se animan a hacer",
+              "url": "https://www.10masters.com/es/blog/preguntas-clientes/",
+              "snippet": "**1- “¿Cuánto cuesta el tatuaje?”**\nSin dudas esta puede ser una de las preguntas más comunes y es la que más controversias genera.\nLos precios nunca son estáticos y, por el contrario, siempre están atados a distintas cuestiones como el diseño, los estilos, la cantidad de colores, el tamaño, tipos d...",
+              "date": "2023-06-19",
+              "lastUpdated": "2026-10-08",
+              "source": "web"
+            },
+            {
+              "title": "Cómo responder mensajes de clientes de tatuajes sin perder citas",
+              "url": "https://tatuarte.app/blog/como-responder-mensajes-clientes-tatuajes/",
+              "snippet": "Aprende cómo responder mensajes de clientes de tatuajes: qué preguntar, qué señales de alarma detectar y qué criterios usar antes de cerrar una cita.\n...\nMuchas personas escriben solo «¿Cuánto cuesta un tatuaje?» o «¿Tienes hueco?» sin contar la idea, la zona ni el tamaño.\nSin esos datos, cualquier ...",
+              "date": "2026-11-24",
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "Preguntas para la consulta de un tatuaje: tamaño, zona y referencias",
+              "url": "https://vitrinio.app/es/blog/tattoo-consultation-questions",
+              "snippet": "Pida el tamaño en centímetros, el punto exacto y hacia dónde debe mirar, dos o tres imágenes de referencia con el motivo de cada una, los tatuajes o cicatrices cercanos y el presupuesto.\n...\n1. ¿Qué quiere que represente el tatuaje?\nDescríbalo en una frase.\n2. ¿Cuántos centímetros de alto tendría?\n....",
+              "date": "2026-12-05",
+              "lastUpdated": "2026-12-10",
+              "source": "web"
+            },
+            {
+              "title": "Cobrar por hora o por pieza: cómo decide un tatuador el precio",
+              "url": "https://tatuarte.app/blog/cobrar-hora-pieza-tatuador-que-preguntar-antes-contratar/",
+              "snippet": "Qué preguntar a un tatuador antes de contratar según cobre por hora o por pieza, qué señales de alarma detectar y los criterios para decidir.\n...\nEn este artículo verás qué preguntar al tatuador, qué señales de alarma detectar y qué criterios usar antes de decidir.\n...\n## Qué preguntar antes de cont...",
+              "date": "2026-11-19",
+              "lastUpdated": "2026-12-06",
+              "source": "web"
+            }
+          ],
+          "citationUrls": [
+            "https://inkup.io/blog/como-cualificar-consultas-en-tatuajes",
+            "https://tatuarte.app/blog/plantilla-mensaje-presupuesto-tatuaje-whatsapp-no-perder-clientes/",
+            "https://tatuarte.app/blog/preguntas-clave-primera-consulta-filtrar-clientes-presupuesto/",
+            "https://tatuarte.app/blog/como-hacer-presupuesto-tatuaje-chat-que-cliente-se-vaya/",
+            "https://tatuarte.app/blog/plantilla-mensajes-filtrar-clientes-solo-precio-whatsapp/",
+            "https://inkup.io/blog/plantilla-cualificacion-tatuajes",
+            "https://www.10masters.com/es/blog/preguntas-clientes/",
+            "https://tatuarte.app/blog/como-responder-mensajes-clientes-tatuajes/",
+            "https://vitrinio.app/es/blog/tattoo-consultation-questions",
+            "https://tatuarte.app/blog/cobrar-hora-pieza-tatuador-que-preguntar-antes-contratar/"
+          ],
+          "relatedQuestions": [],
+          "images": [],
+          "query": "qué preguntar a un cliente antes de dar precio de un tatuaje",
+          "provider": "Perplexity",
+          "engine": "Perplexity"
+        }
+      }
+    }
+  },
+  {
+    "query": "software para estudios de tatuaje en España",
+    "organicOwnPosition": null,
+    "engines": {
+      "perplexitySearchResult": {
+        "mentionsBrand": false,
+        "answer": {
+          "text": "En España hay varias opciones especializadas para gestionar un estudio de tatuajes. Las más completas son:\n\n| Software | Adecuado para | Funciones destacadas |\n|---|---|---|\n| **Inkoru** | Estudios con varios artistas y cabinas | Agenda por artista/cabina, consentimientos digitales y gestión de clientes[1] |\n| **TattooNet** | Estudios de tatuaje y piercing | Citas, consentimientos, ingresos, gastos, estadísticas y facturación adaptada a España[2] |\n| **CoolTattooConsent** | Estudios que priorizan la documentación | Reservas online, consentimientos, clientes, ingresos, gastos y facturación[3] |\n| **Ink on Sky Pro** | Estudios que quieren automatizar reservas | Booking online, calendario centralizado, recordatorios y consentimientos digitales[4] |\n| **Tattoo Base** | Estudios que necesitan controlar artistas y comisiones | Fichas de clientes, consentimientos en tablet, fotos, cobros y comisiones; datos alojados en la UE[5] |\n| **Tatuica** | Estudios con equipo y procesos sanitarios | Agenda, cobros, comisiones, consentimientos, registros de autoclave y limpieza[6] |\n| **Zolmi** | Estudios que combinan tatuajes y venta de productos | Reservas de varios tatuadores, sesiones, pagos, señales y productos de aftercare[9] |\n\n### Recomendación rápida\n\n- **Tatuador autónomo:** Ink on Sky Pro o Tattoo Base.\n- **Estudio con varios artistas:** Inkoru, TattooNet o Tatuica.\n- **Máximo control sanitario y documental:** Tatuica o CoolTattooConsent.\n- **Gestión de comisiones, cobros y fotos:** Tattoo Base.\n- **Reservas, señales y venta de productos:** Zolmi.\n\nAntes de contratar, conviene comprobar que el programa permite adaptar el consentimiento informado a la comunidad autónoma, exportar los datos, gestionar el RGPD, emitir facturas y controlar las señales y cancelaciones. Para Canarias, Ceuta o Melilla, TattooNet declara compatibilidad con necesidades fiscales específicas[8].",
+          "sources": [
+            {
+              "title": "Mejor programa para tatuadores España 2027: 7 opciones",
+              "url": "https://taddoo.com/es/blog/best-tattoo-software-spain-2027",
+              "snippet": "Para la mayoría de los tatuadores autónomos en España, el mejor programa en 2027 es Taddoo: solicitudes, agenda, señales, consentimiento informado digital, link in bio con flash, Tap to Pay y contabilidad en una sola app, desde 14 € al mes sin comisión sobre la facturación.\nLos estudios grandes que ...",
+              "date": "2026-11-04",
+              "lastUpdated": "2026-11-04",
+              "source": "web"
+            },
+            {
+              "title": "Software para estudios de tatuajes en España con soporte 24/7",
+              "url": "https://www.tattoonet.es/software-para-estudios-de-tatuajes-en-espana-con-soporte-24-7/",
+              "snippet": "Software para estudios de tatuajes en España con soporte 24/7 - Tattoonet.es\n# Software para estudios de tatuajes en España con soporte 24/7\n...\n## El único software para estudios de tatuajes en España con soporte 24/7\n...\nPor eso en **TattooNet.es** hemos dado un paso más: añadir un sistema de chat...",
+              "date": "2026-03-04",
+              "lastUpdated": "2026-10-13",
+              "source": "web"
+            },
+            {
+              "title": "El sistema de gestión completo para tu estudio de tatuajes",
+              "url": "https://cooltattooconsent.com/",
+              "snippet": "CoolTattooConsent, Gestión de Tattoo Studios\n...\nSistema de gestión completo para estudios\n# El sistema de gestión completo para tu estudio de tatuajes\nConsentimientos digitales, reservas online sin registro para tus clientes, control de ingresos y gastos, gestión de clientes, calendario y facturaci...",
+              "date": null,
+              "lastUpdated": "2026-12-01",
+              "source": "web"
+            },
+            {
+              "title": "Software para Estudios de Tatuaje - Ink on Sky Pro",
+              "url": "https://software.inkonsky.com/",
+              "snippet": "Software para Estudios de Tatuaje - Ink on Sky Pro\n# Ink on Sky El software creado para gestionar tu estudio de tatuaje\nAutomatiza la gestión de tu estudio con tu propio formulario online de booking , consentimientos digitales, calendario centralizado, recordatorios y más.\nTodo diseñado por y para t...",
+              "date": "2021-05-28",
+              "lastUpdated": "2026-10-31",
+              "source": "web"
+            },
+            {
+              "title": "Software y programa para estudios de tatuaje | Tattoo Base",
+              "url": "https://tattoobase.app/",
+              "snippet": "Software y programa para estudios de tatuaje | Tattoo Base\nSoftware para estudios de tatuaje y tatuadores\n# El programa de gestión para tu estudio de tatuajes\nClientes que rellenan ellos sus datos con un QR, consentimientos firmados en tablet, comisiones de cada tatuador, fotos y agenda.\n...\nLa apli...",
+              "date": "2026-11-28",
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "Gestión Integral de Estudios de Tatuaje, No Solo una Agenda Bonita",
+              "url": "https://www.tatuica.com/soluciones/estudios-tatuaje",
+              "snippet": "Software para estudios de tatuaje con equipo | Tatuica\nGestión Integral de Estudios de Tatuaje\n# Gestión Integral de Estudios de Tatuaje, No Solo una Agenda Bonita\n...\nTatuica es el sistema de administración que sostiene esa transición.\n...\nSustituye las tres herramientas sueltas que suele usar un e...",
+              "date": null,
+              "lastUpdated": "2026-12-13",
+              "source": "web"
+            },
+            {
+              "title": "Mejores software de gestión para estudios de tatuaje (2026)",
+              "url": "https://bryana.es/blog/mejores-software-gestion-estudio-tatuaje-2026",
+              "snippet": "Mejores software de gestión para estudios de tatuaje (2026)\n...\n# Mejores software de gestión para estudios de tatuaje (2026)\n...\nEste artículo separa el grano de la paja: software que se usa para **gestionar un estudio de tatuaje** en España, con lo que hace bien cada uno y para quién encaja.\n...\n#...",
+              "date": "2026-07-06",
+              "lastUpdated": "2026-11-23",
+              "source": "web"
+            },
+            {
+              "title": "Inicio - Tattoonet.es, Gestión de Estudios de Tatuajes",
+              "url": "https://www.tattoonet.es/",
+              "snippet": "Inicio - Tattoonet.es, Gestión de Estudios de Tatuajes\n# TATTOONET.ES SOFTWARE DE GESTIÓN PARA ESTUDIOS DE TATUAJES / TATUADORES / PIERCERS. Aplica inteligencia a tu negocio para ganar más clientes.\n...\nControla gráficamente los ingresos obtenidos y gastos, mes a mes, con tus tatuajes, piercings, et...",
+              "date": "2022-02-26",
+              "lastUpdated": "2026-12-01",
+              "source": "web"
+            },
+            {
+              "title": "Software para estudios de tatuajes | Zolmi",
+              "url": "https://zolmi.es/software/estudios-tatuajes",
+              "snippet": "Software para estudios de tatuajes | Zolmi\n# Software para estudios de tatuajes\nReúne las reservas de los tatuadores, los formularios de consulta y las notas de clientes.\nConsulta la disponibilidad y registra cada sesión al cobrar sin pasar de una lista a otra.\n...\nGestiona las reservas de varios ta...",
+              "date": null,
+              "lastUpdated": "2026-12-13",
+              "source": "web"
+            },
+            {
+              "title": "Comparativa de software para estudios de tatuaje en España",
+              "url": "https://tattoohealth.ai/es/comparativa-software-estudios-tatuaje",
+              "snippet": "Comparativa de software para estudios de tatuaje (España) | TattooHealth\nComparativa SEO con intención de compra\n# Comparativa de software para estudios de tatuaje en España\nEsta comparativa usa como punto de partida el análisis público de StudioApp sobre las apps del sector (Studioapp, Inkoru, Inko...",
+              "date": null,
+              "lastUpdated": "2026-10-17",
+              "source": "web"
+            }
+          ],
+          "citationUrls": [
+            "https://taddoo.com/es/blog/best-tattoo-software-spain-2027",
+            "https://www.tattoonet.es/software-para-estudios-de-tatuajes-en-espana-con-soporte-24-7/",
+            "https://cooltattooconsent.com/",
+            "https://software.inkonsky.com/",
+            "https://tattoobase.app/",
+            "https://www.tatuica.com/soluciones/estudios-tatuaje",
+            "https://bryana.es/blog/mejores-software-gestion-estudio-tatuaje-2026",
+            "https://www.tattoonet.es/",
+            "https://zolmi.es/software/estudios-tatuajes",
+            "https://tattoohealth.ai/es/comparativa-software-estudios-tatuaje"
+          ],
+          "relatedQuestions": [],
+          "images": [],
+          "query": "software para estudios de tatuaje en España",
+          "provider": "Perplexity",
+          "engine": "Perplexity"
+        }
+      }
+    }
+  },
+  {
+    "query": "cómo cobrar anticipo o señal de un tatuaje",
+    "organicOwnPosition": null,
+    "engines": {
+      "perplexitySearchResult": {
+        "mentionsBrand": false,
+        "answer": {
+          "text": "Puedes cobrar una **señal al reservar la cita** y descontarla del precio final. En España, lo habitual es usar Bizum, transferencia o un enlace de pago con tarjeta, siempre dejando constancia del cobro.[1][2]\n\n### Cómo hacerlo\n\n1. **Calcula el importe**\n   - Tatuajes pequeños: 30–50 €.\n   - Sesiones medianas: 50–100 €.\n   - Proyectos grandes: 100–200 € o un porcentaje del presupuesto.[3]\n   - También puedes fijar, por ejemplo, un **30–50 % del total**.\n\n2. **Define las condiciones por escrito**\n   Indica:\n   - Importe de la señal.\n   - Que se descuenta del precio final.\n   - Qué incluye: reserva de la cita, diseño o ambos.\n   - Plazo para cancelar o cambiar la cita.\n   - Qué ocurre si el cliente no se presenta.\n   - En qué casos se devuelve o se conserva la señal.\n\n3. **Cobra antes de bloquear la fecha**\n   No confirmes definitivamente la cita hasta recibir el pago y comprobarlo. Después, registra el importe junto a la fecha y envía una confirmación.[4]\n\n4. **Usa un método trazable**\n   - **Bizum:** rápido y práctico.\n   - **Transferencia:** recomendable para importes altos.\n   - **Enlace de pago o TPV:** permite pagar con tarjeta y genera justificante.\n   - **Efectivo:** entrega siempre un recibo.\n\n5. **Cobra el resto el día del tatuaje**\n   Entrega un desglose con el precio total, la señal descontada y la cantidad pendiente.[5]\n\n### Mensaje listo para enviar\n\n> Para reservar tu cita del día **[fecha] a las [hora]**, se requiere una señal de **[importe] €**.  \n> La señal se descontará del precio final del tatuaje.  \n> Puedes pagar por **Bizum/transferencia/enlace de pago**.  \n> Los cambios o cancelaciones con menos de **[X días]** de antelación implican la pérdida de la señal. Si avisas dentro del plazo, podremos cambiar la fecha una vez, según disponibilidad.  \n> La cita quedará confirmada cuando se reciba el pago.\n\nConviene adaptar la política a tu situación y comprobar sus implicaciones fiscales y legales en España, especialmente si trabajas como autónomo.",
+          "sources": [
+            {
+              "title": "Cuánto pedir de anticipo o señal por un tatuaje y cómo cobrarlo",
+              "url": "https://citaflow.com/blog/anticipo-senal-tatuaje/",
+              "snippet": "# Cuánto pedir de anticipo o señal por un tatuaje y cómo cobrarlo\nAquí verás cuánto pedir de anticipo o señal por un tatuaje, si se descuenta del precio final y cuándo se devuelve.\n...\nEl **anticipo o señal de un tatuaje** es el dinero que el cliente adelanta para reservar su sesión: aparta el hueco...",
+              "date": "2026-12-03",
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "Cuánto cobrar de señal por un tatuaje y cómo gestionarla",
+              "url": "https://www.tatuica.com/blog/senal-tatuaje-cuanto-cobrar/",
+              "snippet": "# Cuánto cobrar de señal por un tatuaje y cómo gestionarla\nLa señal de un tatuaje es el pago por adelantado que hace el cliente para reservar su cita.\n...\nSe cobra al dar la cita, se descuenta del precio final y sus condiciones (qué pasa si el cliente cambia o cancela) tienen que estar por escrito a...",
+              "date": "2026-12-08",
+              "lastUpdated": "2026-12-13",
+              "source": "web"
+            },
+            {
+              "title": "Cómo cobrar señal o depósito en un tatuaje sin que te dejen plantado",
+              "url": "https://bryana.es/blog/cobrar-senal-tatuaje",
+              "snippet": "No estamos hablando de un concepto legal único y cerrado para todos los casos: en la práctica del estudio, la **señal** suele ser un anticipo que confirma intención seria y compensa parte del trabajo de diseño, preparación o bloqueo de fecha.\n...\nNo hay cifra universal.\nLo habitual es moverse entre ...",
+              "date": "2026-05-10",
+              "lastUpdated": "2026-08-28",
+              "source": "web"
+            },
+            {
+              "title": "Cómo cobrar la señal de un tatuaje por transferencia bancaria en 5 pasos",
+              "url": "https://tatuarte.app/blog/como-cobrar-senal-tatuaje-transferencia-bancaria/",
+              "snippet": "Para cobrar la señal de un tatuaje por transferencia bancaria tienes que seguir cinco pasos: fijar el importe, pedir la transferencia con un concepto claro, confirmar el ingreso antes de bloquear la cita, dejar constancia del pago y registrarlo en tu agenda.\n...\n1. Fija el importe de la señal antes ...",
+              "date": "2026-11-27",
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "Cómo cobrar la señal de un tatuaje sin perder clientes",
+              "url": "https://tatuarte.app/blog/como-cobrar-senal-tatuaje-paso-paso/",
+              "snippet": "# Cómo cobrar la señal de un tatuaje sin perder clientes\nSigue las fases para cobrar la señal de un tatuaje: reserva, pago, confirmación y descuento en la sesión.\n...\n## Cómo cobrar señal de tatuaje en seis pasos\n1. Recibe la solicitud y valora la idea con el cliente.\n2. Aprueba la cita y acuerda fe...",
+              "date": "2026-11-20",
+              "lastUpdated": "2026-12-06",
+              "source": "web"
+            },
+            {
+              "title": "Cómo cobrar una señal de reserva de tatuaje de forma segura como autónomo",
+              "url": "https://tatuarte.app/blog/como-cobrar-senal-reserva-tatuaje-segura-autonomo/",
+              "snippet": "Cobrar una señal de reserva de tatuaje de forma segura como autónomo consiste en pedir un pago parcial antes de la cita, dejar por escrito las condiciones y usar un medio trazable.\nSon cinco pasos: definir el importe, fijar las condiciones, elegir el medio de cobro, confirmar el pago y registrarlo.\n...",
+              "date": "2026-11-30",
+              "lastUpdated": "2026-12-06",
+              "source": "web"
+            },
+            {
+              "title": "Cómo cobrar una señal para reservar cita de tatuaje y evitar cancelaciones",
+              "url": "https://tatuarte.app/blog/como-cobrar-senal-tatuaje-reservar-cita-evitar-cancelaciones-criterios/",
+              "snippet": "Cómo cobrar una señal para reservar cita de tatuaje y evitar cancelaciones | TatuARTE\n...\nLa primera es el importe de la señal, que debe ser razonable y descontable del precio final del tatuaje.\nLa segunda es el medio de pago, que debe ser sencillo para quien paga.\n...\nConviene también acordar el mo...",
+              "date": "2026-12-04",
+              "lastUpdated": "2026-12-06",
+              "source": "web"
+            },
+            {
+              "title": "Cómo pedir señal para un tatuaje: pasos, importe y cómo cobrarla",
+              "url": "https://tatuarte.app/blog/como-pedir-senal-tatuaje/",
+              "snippet": "No es un extra: se descuenta del precio final del tatuaje.\n...\n2. Calcula el precio aproximado del tatuaje y decide qué parte pides como señal.\n3. Indica por escrito el importe, el método de pago y el plazo para abonarla.\n...\n5. Confirma la cita solo cuando la señal esté recibida.\n...\nDeja las condi...",
+              "date": "2026-11-24",
+              "lastUpdated": "2026-12-06",
+              "source": "web"
+            },
+            {
+              "title": "Cómo fijar un depósito para un tatuaje que sea justo para ambas partes",
+              "url": "https://tatuarte.app/blog/como-fijar-deposito-tatuaje-justo-ambas-partes/",
+              "snippet": "Para fijar un depósito justo en un tatuaje, sigue cuatro pasos: decide qué parte del precio cubre la reserva, define qué pasa si el cliente cancela, comunícalo por escrito antes de cerrar la cita y deja constancia de que se descuenta del precio final.\n...\n## Cómo fijar la señal paso a paso\n1. Calcul...",
+              "date": "2026-12-08",
+              "lastUpdated": "2026-12-08",
+              "source": "web"
+            },
+            {
+              "title": "bryana.es › blog › deposito-senal-tatuaje-como-cobrarloCómo cobrar depósito en un estudio de tatuaje sin líos",
+              "url": "https://bryana.es/blog/deposito-senal-tatuaje-como-cobrarlo",
+              "snippet": "Cobrar un **depósito o señal** al reservar cita es una de las medidas más eficaces.\n...\n- **Tatuajes pequeños (menos de 1 h):** 30-50 € de señal\n- **Sesiones medianas (2-4 h):** 50-100 €\n- **Sesiones largas o proyectos grandes:** 100-200 € o un porcentaje del presupuesto\n...\nLo habitual es que sí: e...",
+              "date": "2026-06-01",
+              "lastUpdated": "2026-11-07",
+              "source": "web"
+            }
+          ],
+          "citationUrls": [
+            "https://citaflow.com/blog/anticipo-senal-tatuaje/",
+            "https://www.tatuica.com/blog/senal-tatuaje-cuanto-cobrar/",
+            "https://bryana.es/blog/cobrar-senal-tatuaje",
+            "https://tatuarte.app/blog/como-cobrar-senal-tatuaje-transferencia-bancaria/",
+            "https://tatuarte.app/blog/como-cobrar-senal-tatuaje-paso-paso/",
+            "https://tatuarte.app/blog/como-cobrar-senal-reserva-tatuaje-segura-autonomo/",
+            "https://tatuarte.app/blog/como-cobrar-senal-tatuaje-reservar-cita-evitar-cancelaciones-criterios/",
+            "https://tatuarte.app/blog/como-pedir-senal-tatuaje/",
+            "https://tatuarte.app/blog/como-fijar-deposito-tatuaje-justo-ambas-partes/",
+            "https://bryana.es/blog/deposito-senal-tatuaje-como-cobrarlo"
+          ],
+          "relatedQuestions": [],
+          "images": [],
+          "query": "cómo cobrar anticipo o señal de un tatuaje",
+          "provider": "Perplexity",
+          "engine": "Perplexity"
+        }
+      }
+    }
+  },
+  {
+    "query": "cómo poner el link de WhatsApp en Instagram siendo tatuador",
+    "organicOwnPosition": null,
+    "engines": {
+      "perplexitySearchResult": {
+        "mentionsBrand": true,
+        "answer": {
+          "text": "Para poner WhatsApp en tu Instagram como tatuador:\n\n1. **Crea tu enlace**\n   Usa este formato:\n\n   `https://wa.me/TUNUMERO`\n\n   Incluye el prefijo del país, sin `+`, espacios ni guiones. Para España, por ejemplo:  \n   `https://wa.me/34612345678`[1][3]\n\n2. **Añádelo a tu perfil**\n   - Entra en Instagram y abre tu perfil.\n   - Pulsa **Editar perfil**.\n   - Ve a **Enlaces → Añadir enlace externo**.\n   - Pega el enlace.\n   - Como título, escribe **Pedir cita por WhatsApp** o **Consultar disponibilidad**.\n   - Guarda los cambios.[2][3]\n\n3. **Activa el botón de WhatsApp**\n   Si tienes cuenta profesional, ve a **Editar perfil → Opciones de contacto → WhatsApp Business**, introduce tu número y confirma el código. Así aparecerá un botón de WhatsApp en tu perfil.[4][8]\n\nPara facilitar las consultas, puedes usar un mensaje automático:\n\n```text\nhttps://wa.me/34612345678?text=Hola%2C%20quiero%20informaci%C3%B3n%20para%20hacerme%20un%20tatuaje\n```\n\nUna bio eficaz podría ser:\n\n> Tatuador/a especializado/a en línea fina y blackwork  \n> 📍 Madrid  \n> Citas y presupuestos por WhatsApp 👇\n\nTambién puedes pegar el mismo enlace en el sticker **Enlace** de tus historias y guardarlo en una destacada llamada **Citas**.[3]",
+          "sources": [
+            {
+              "title": "Link de WhatsApp en la bio de Instagram: checklist completa",
+              "url": "https://inkup.io/blog/link-en-bio-que-convierte-a-whatsapp",
+              "snippet": "## TL;DR - Link de WhatsApp para Instagram, versión tatuador\nEl link de WhatsApp para Instagram es un enlace wa.me con tu número (y, si quieres, un mensaje prellenado) que, puesto en la bio o en el botón de contacto, abre un chat contigo en WhatsApp.\n- **Formato correcto** — wa.me/ + prefijo de país...",
+              "date": "2026-03-16",
+              "lastUpdated": "2026-11-16",
+              "source": "web"
+            },
+            {
+              "title": "Add or remove your WhatsApp link on Instagram | Instagram Help Center",
+              "url": "https://business-auth.facebook.com/help/instagram/1230661308677126",
+              "snippet": "Add or remove your WhatsApp link on Instagram | Instagram Help Center\n# Add or remove your WhatsApp link on Instagram\nYou can now add your WhatsApp link to your Instagram profile, allowing friends to contact you directly on WhatsApp.\n...\n**To add your WhatsApp link:**\n1. On your Instagram, tap **Edi...",
+              "date": null,
+              "lastUpdated": "2026-12-05",
+              "source": "web"
+            },
+            {
+              "title": "¿Cómo poner el link de WhatsApp en Instagram? 3 opciones",
+              "url": "https://www.tiendanube.com/blog/como-poner-link-de-whatsapp-en-instagram/",
+              "snippet": "Para **poner el link de WhatsApp en Instagram** tienes 3 opciones: agregarlo en la biografía de tu perfil, sumarlo como botón de contacto (en cuentas profesionales) o compartirlo en una *story* (historia).\nEn todos los casos necesitas primero generar tu enlace con el formato *https://wa.me/* seguido...",
+              "date": "2026-05-18",
+              "lastUpdated": "2026-12-12",
+              "source": "web"
+            },
+            {
+              "title": "Cómo añadir WhatsApp a tu cuenta de Instagram",
+              "url": "https://trengo.com/es/blog/anadir-whatsapp-instagram",
+              "snippet": "# Cómo añadir WhatsApp a tu cuenta de Instagram\n## ¿Qué significa añadir WhatsApp a Instagram?\n### Resumen\nPara añadir WhatsApp a Instagram, debes vincular tu cuenta de WhatsApp Business a tu perfil profesional de Instagram para que aparezca un botón de WhatsApp en él, o bien añadir un enlace de Wha...",
+              "date": null,
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "Cómo poner el link de WhatsApp en Instagram: bio, historias y posts",
+              "url": "https://www.zoye.io/es/blog/link-do-whatsapp-no-instagram",
+              "snippet": "# Cómo poner el link de WhatsApp en Instagram: bio, historias y posts\n...\n**Respuesta rápida:** para poner el link de WhatsApp en Instagram, arma una dirección `https://wa.me/` con tu número completo y un mensaje predefinido, pégala en Editar perfil, Enlaces, Agregar enlace externo, y usa el mismo l...",
+              "date": "2026-12-05",
+              "lastUpdated": "2026-12-11",
+              "source": "web"
+            },
+            {
+              "title": "Cómo agregar un enlace de Whatsapp para Instagram: Guía paso a paso",
+              "url": "https://www.kommo.com/es/blog/enlace-de-whatsapp/",
+              "snippet": "## ¿Cómo poner un enlace de WhatsApp en Instagram?\n...\nPero antes de eso, asegúrate de que tienes una cuenta de Instagram Business activa y una cuenta de WhatsApp Business.\nUna vez que las tengas activadas, puedes utilizar uno de los tres métodos siguientes y empezar:\n💡 Agrega un Botón de Acción a t...",
+              "date": null,
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "Enlace de WhatsApp en Instagram: cómo ponerlo paso a paso",
+              "url": "https://tuapppara.com/redes/enlace-whatsapp-instagram/",
+              "snippet": "Para poner un enlace de WhatsApp en Instagram, ve a **Editar perfil → Enlaces → Añadir enlace externo** y pega tu URL `https://wa.me/<código de país y número>`.\nFunciona en cuentas personales y profesionales.\n...\nWhatsApp usa una dirección del tipo:\n```\nhttps://wa.me/34600111222\n...\n## Opción 1: enl...",
+              "date": "2026-06-24",
+              "lastUpdated": "2026-12-14",
+              "source": "web"
+            },
+            {
+              "title": "Cómo poner el link de WhatsApp en Instagram: bio, historias y botón",
+              "url": "https://funnelchat.com/blogs/link-whatsapp-instagram/",
+              "snippet": "Para poner el link de WhatsApp en Instagram tienes tres lugares: la sección de enlaces de tu perfil, que admite hasta cinco; el sticker de enlace de las historias; y, si tu cuenta es profesional, el botón de contacto de WhatsApp.\nEn los dos primeros pegas un enlace del tipo wa.me seguido de tu númer...",
+              "date": "2026-12-07",
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "Enlace de WhatsApp en tu bio e historias de Instagram",
+              "url": "https://linktw.in/es/guides/whatsapp-link-on-instagram",
+              "snippet": "Para poner WhatsApp en tu Instagram, crea un enlace de chat y publícalo donde Instagram deja tocar: un link en tu bio, un sticker de enlace en tus historias y tus respuestas en los mensajes directos.\n...\nPega tu enlace de chat de WhatsApp y publica el enlace corto.\n...\n1. **Copia tu enlace de chat d...",
+              "date": "2026-11-27",
+              "lastUpdated": "2026-11-27",
+              "source": "web"
+            },
+            {
+              "title": "Cómo añadir un enlace de WhatsApp a tu bio de Instagram -",
+              "url": "https://generatewalink.com/es/como-anadir-un-enlace-de-whatsapp-a-tu-bio-de-instagram/",
+              "snippet": "## Cómo añadir un enlace de WhatsApp a tu bio de Instagram\n...\nAntes de añadir nada en Instagram, necesitas un enlace de WhatsApp correctamente formateado.\nEl formato correcto es `https://wa.me/TUNUMERO` donde el número incluye el código de país sin el símbolo +.\nPor ejemplo, si tu número es +34 612...",
+              "date": "2026-03-18",
+              "lastUpdated": "2026-04-05",
+              "source": "web"
+            }
+          ],
+          "citationUrls": [
+            "https://inkup.io/blog/link-en-bio-que-convierte-a-whatsapp",
+            "https://business-auth.facebook.com/help/instagram/1230661308677126",
+            "https://www.tiendanube.com/blog/como-poner-link-de-whatsapp-en-instagram/",
+            "https://trengo.com/es/blog/anadir-whatsapp-instagram",
+            "https://www.zoye.io/es/blog/link-do-whatsapp-no-instagram",
+            "https://www.kommo.com/es/blog/enlace-de-whatsapp/",
+            "https://tuapppara.com/redes/enlace-whatsapp-instagram/",
+            "https://funnelchat.com/blogs/link-whatsapp-instagram/",
+            "https://linktw.in/es/guides/whatsapp-link-on-instagram",
+            "https://generatewalink.com/es/como-anadir-un-enlace-de-whatsapp-a-tu-bio-de-instagram/"
+          ],
+          "relatedQuestions": [],
+          "images": [],
+          "query": "cómo poner el link de WhatsApp en Instagram siendo tatuador",
+          "provider": "Perplexity",
+          "engine": "Perplexity"
+        }
+      }
+    }
+  },
+  {
+    "query": "mejor app para tatuadores para gestionar consultas y citas",
+    "organicOwnPosition": null,
+    "engines": {
+      "perplexitySearchResult": {
+        "mentionsBrand": false,
+        "answer": {
+          "text": "Para **gestionar consultas y citas de tatuajes en España**, la mejor opción general parece ser **Tattoomorrow**: está diseñada específicamente para tatuadores, permite organizar proyectos de clientes, agenda, fichas, recordatorios, documentos y facturación desde móvil o tableta.[7]\n\n### Recomendaciones según tu caso\n\n- **Tattoomorrow**: mejor opción especializada para un tatuador o estudio que quiere centralizar agenda, clientes, documentación y facturación.[7]\n- **INKONSKY PRO**: buena alternativa para estudios de tatuaje y piercing; incluye citas online, consentimientos digitales, inventario, tickets e informes, y está disponible en la App Store española.[5]\n- **Fresha**: recomendable si quieres reservas online, depósitos, gestión de clientes y control de clientes sin cita previa desde una aplicación móvil.[6]\n- **Koalendar**: adecuada si buscas algo sencillo para recibir solicitudes, programar consultas —presenciales o por videollamada— y compartir un enlace de reserva.[10]\n- **Reservio**: opción general fácil de usar, con reservas 24/7, pagos online, notas de clientes y recordatorios automáticos.[8]\n\n**Elección rápida:**  \n- Tatuador autónomo: **Tattoomorrow**.  \n- Estudio con varios artistas: **INKONSKY PRO** o **Fresha**.  \n- Solo necesitas un calendario y formulario de consulta: **Koalendar**.  \n\nAntes de decidir, comprueba que la plataforma permita **aprobar manualmente cada solicitud**, cobrar una **señal**, enviar formularios de consentimiento y gestionar correctamente los datos personales conforme al RGPD.",
+          "sources": [
+            {
+              "title": "Mejores apps de citas para tatuadores | Worktude",
+              "url": "https://worktude.com/es/blog/mejores-apps-de-citas-para-tatuadores",
+              "snippet": "Mejores apps de citas para tatuadores | Worktude\n...\n# ¿Cuál es la mejor app de citas para tatuadores?\nLa mejor app de citas para la mayoría de los tatuadores es Tattoo Studio Pro, que incluye señal, consentimiento informado y recordatorios por SMS ilimitados en todos sus planes, desde 29 US$ al mes...",
+              "date": "2026-12-15",
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "Los 7 mejores software de reservas para tatuadores y estudios: menos gestión, más arte",
+              "url": "https://koalendar.com/es/blog/mejores-sofware-de-reservas-para-tatuadores",
+              "snippet": "Las 7 mejores apps para gestionar citas para tatuadores\n...\n## Tabla comparativa: funciones y precios de un vistazo\n| | |InkDesk|Venue|Tattoo Studio Pro|Porter| |Square|\n|--|--|--|--|--|--|--|--|\n...\n## Las mejores apps para reservar tatuajes que vale la pena considerar\nAquí tienes siete aplicacione...",
+              "date": "2026-05-05",
+              "lastUpdated": "2026-10-31",
+              "source": "web"
+            },
+            {
+              "title": "Los 8 mejores software y apps de reservas para tatuadores en 2026 (comparados)",
+              "url": "https://www.booknetic.com/es/blog/mejor-plugin-para-reservar-citas-de-tatuajes-para-wordpress",
+              "snippet": "Los 8 mejores software y apps de reservas para tatuadores en 2026 (comparados)\n...\n# Los 8 mejores software y apps de reservas para tatuadores en 2026 (comparados)\n...\nComparamos ocho herramientas en lo que importa en un estudio: flujo de solicitudes y consultas, depósitos con condiciones, consentim...",
+              "date": "2025-08-12",
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "Las 7 mejores aplicaciones para tatuadores en 2026 (para reservas ...",
+              "url": "https://www.jotform.com/es/blog/mejores-aplicaciones-para-tatuadores/",
+              "snippet": "Las 7 mejores aplicaciones para tatuadores en 2026 (para reservas, diseño y gestión de clientes) | Jotform Blog\n...\nEstas siete mejores aplicaciones para tatuadores cubren todo lo que necesita para dirigir un estudio moderno.\n…\n### 1. Jotform\nCualquier negocio de tatuajes exitoso necesita un proceso...",
+              "date": "2026-08-11",
+              "lastUpdated": "2026-11-07",
+              "source": "web"
+            },
+            {
+              "title": "inkonsky pro - App Store",
+              "url": "https://apps.apple.com/es/app/inkonsky-pro/id6450717202",
+              "snippet": "# INKONSKY PRO\n## Estudios de Tatuaje\nGratis · Diseñada para iPad\nPara todo lo que tu estudio de tatuaje necesita.\nINKONSKY te ayuda a optimizar tu actividad y aumentar tus ingresos.\nTodo en uno ¿Quién lo hubiera creído?\n- Gestión de citas - Citas Online - Consentimientos informados digitales - Gest...",
+              "date": "2024-12-20",
+              "lastUpdated": "2025-12-12",
+              "source": "web"
+            },
+            {
+              "title": "El mejor software para estudios de tatuajes y piercings para ofrecer una mejor experiencia a tus clientes y hacer crecer tu negocio",
+              "url": "https://www.fresha.com/es/for-business/tattoo-and-piercing",
+              "snippet": "# El mejor software para estudios de tatuajes y piercings para ofrecer una mejor experiencia a tus clientes y hacer crecer tu negocio\nUtiliza nuestro sistema inteligente de gestión de citas y nuestras herramientas de gestión de depósitos y de gestión de clientes, muy fáciles de usar, y ten siempre c...",
+              "date": null,
+              "lastUpdated": "2026-12-09",
+              "source": "web"
+            },
+            {
+              "title": "Software para estudio de tatuaje y app tatuador | Tattoomorrow",
+              "url": "https://www.tattoomorrow.com/es",
+              "snippet": "Software para estudio de tatuaje y app tatuador | Tattoomorrow\n...\nLa aplicación de gestión para tatuadores, maquilladores permanentes y piercers.\nTodo en uno.\n...\nTattoomorrow reemplaza las agendas de papel y las carpetas de clientes por una solución digital simple y segura.\n...\nRecordatorio de cit...",
+              "date": null,
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "El mejor software para tu estudio de tatuajes | Reservio Blog",
+              "url": "https://www.reservio.com/es/blog/consejos/5-mejores-programas-para-estudios-de-tatuaje",
+              "snippet": "El mejor software para tu estudio de tatuajes | Reservio Blog\n...\n- Reservar desde el móvil: por qué es esencial en 2026\n...\n# 5 mejores programas para estudios de tatuaje: Elige el adecuado\n...\nHemos investigado por ti y hemos elaborado una lista de los cinco mejores sistemas de reservas adaptados ...",
+              "date": "2024-10-17",
+              "lastUpdated": "2026-10-17",
+              "source": "web"
+            },
+            {
+              "title": "Mejor Gestión de Negocios de Tatuajes",
+              "url": "https://www.g2.com/es/categories/tattoo-business-management",
+              "snippet": "# Mejor Gestión de Negocios de Tatuajes\n...\n…\n### Studioflo\nStudioflo es una plataforma de gestión empresarial impulsada por inteligencia artificial, diseñada específicamente para artistas del tatuaje, estudios privados y tiendas con múltiples artistas.\nEn su núcleo se encuentra un asistente virtual...",
+              "date": null,
+              "lastUpdated": "2026-12-15",
+              "source": "web"
+            },
+            {
+              "title": "Software de Citas para Estudios de Tatuajes | Koalendar",
+              "url": "https://koalendar.com/es/software-agendar-citas-para/tatuadores",
+              "snippet": "Software de Citas para Estudios de Tatuajes | Koalendar\n...\n# Software de Citas para Estudios de Tatuajes\nOptimiza tus reservas, evita conflictos de programación y ofrece a los clientes la libertad de reservar tatuajes online en cualquier momento, sin más mensajes de ida y vuelta ni oportunidades pe...",
+              "date": null,
+              "lastUpdated": "2026-12-02",
+              "source": "web"
+            }
+          ],
+          "citationUrls": [
+            "https://worktude.com/es/blog/mejores-apps-de-citas-para-tatuadores",
+            "https://koalendar.com/es/blog/mejores-sofware-de-reservas-para-tatuadores",
+            "https://www.booknetic.com/es/blog/mejor-plugin-para-reservar-citas-de-tatuajes-para-wordpress",
+            "https://www.jotform.com/es/blog/mejores-aplicaciones-para-tatuadores/",
+            "https://apps.apple.com/es/app/inkonsky-pro/id6450717202",
+            "https://www.fresha.com/es/for-business/tattoo-and-piercing",
+            "https://www.tattoomorrow.com/es",
+            "https://www.reservio.com/es/blog/consejos/5-mejores-programas-para-estudios-de-tatuaje",
+            "https://www.g2.com/es/categories/tattoo-business-management",
+            "https://koalendar.com/es/software-agendar-citas-para/tatuadores"
+          ],
+          "relatedQuestions": [],
+          "images": [],
+          "query": "mejor app para tatuadores para gestionar consultas y citas",
+          "provider": "Perplexity",
+          "engine": "Perplexity"
+        }
+      }
+    }
+  }
+]
