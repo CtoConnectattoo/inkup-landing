@@ -1,16 +1,12 @@
 import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/seo"
 
-export const metadata: Metadata = {
-  title: "Testimonio de Nath Rubio - Inkup",
+export const metadata: Metadata = pageMetadata({
+  path: "/testimonio-nath",
+  title: "Testimonio de Nath Rubio, tatuadora | Inkup",
   description:
-    "Descubre cómo Nath Rubio, tatuadora profesional, utiliza Inkup para automatizar sus consultas y mejorar su negocio.",
-  openGraph: {
-    title: "Testimonio de Nath Rubio - Inkup",
-    description:
-      "Descubre cómo Nath Rubio, tatuadora profesional, utiliza Inkup para automatizar sus consultas y mejorar su negocio.",
-    type: "website",
-  },
-}
+    "Descubre cómo Nath Rubio, tatuadora profesional, utiliza Inkup para recibir sus consultas completas y organizar mejor su negocio.",
+})
 
 export default function TestimonioNathPage() {
   return (

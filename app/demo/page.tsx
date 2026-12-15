@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { OG_IMAGE } from "@/lib/seo"
 import Script from "next/script"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
     siteName: "Inkup",
     locale: "es_ES",
     type: "website",
+    images: [OG_IMAGE],
   },
 }
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/seo"
 import Image from "next/image"
 import Link from "next/link"
 import { Header } from "@/components/header"
@@ -57,10 +58,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     }
   }
 
-  return {
+  return pageMetadata({
+    path: `/autores/${author.slug}`,
     title: `${author.name} - Inkup`,
     description: author.bio,
-  }
+  })
 }
 
 export default function AuthorPage({ params }: PageProps) {

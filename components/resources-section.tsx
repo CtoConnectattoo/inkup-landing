@@ -11,7 +11,7 @@ export function ResourcesSection() {
     <section className="w-full py-16 md:py-24 bg-gradient-to-br from-purple-50 via-white to-pink-50">
       <div className="container px-4 mx-auto">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Recursos para crecer tu negocio</h2>
+          <h1 className="text-3xl md:text-4xl font-bold mb-4">Recursos para crecer tu negocio</h1>
           <p className="text-xl text-muted-foreground">
             Descubre contenido exclusivo para ayudarte a optimizar tu trabajo y pasar menos tiempo contestando mensajes
           </p>

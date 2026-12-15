@@ -32,6 +32,8 @@ interface PricingSectionProps {
   defaultPeriod?: "monthly" | "annual"
   /** Texto bajo las tarjetas (condiciones de la prueba, etc.) */
   note?: React.ReactNode
+  /** Etiqueta del título: h1 en /precios, h2 donde la página ya tiene su H1 */
+  titleAs?: "h1" | "h2"
 }
 
 /* Planes tal y como existen hoy en hi.inkup.io (config/plans.ts de la app y catálogo seo/producto/funcionalidades.json). */
@@ -72,7 +74,9 @@ export function PricingSection({
   customTiers,
   defaultPeriod = "annual",
   note,
+  titleAs = "h2",
 }: PricingSectionProps) {
+  const TitleTag = titleAs
   const [isAnnual, setIsAnnual] = React.useState(defaultPeriod === "annual")
   const pathname = usePathname()
 
@@ -100,9 +104,9 @@ export function PricingSection({
     <section className="py-16 md:py-24">
       <div className="container px-4 mx-auto text-left">
         <div className="text-center space-y-8 mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight">
+          <TitleTag className="text-4xl md:text-5xl font-bold tracking-tight">
             {title || "Precios simples y transparentes"}
-          </h2>
+          </TitleTag>
           <p className="text-xl text-muted-foreground">{subtitle || "7 días de prueba · Hoy no pagas nada · Sin permanencia"}</p>
           <PricingToggle onPeriodChange={setIsAnnual} defaultValue={isAnnual} hideAnnual={isLandingTattoo} />
         </div>

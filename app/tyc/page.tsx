@@ -1,4 +1,13 @@
+import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/seo"
 import { Header } from "@/components/header"
+
+export const metadata: Metadata = pageMetadata({
+  path: "/tyc",
+  title: "Términos y condiciones de uso | Inkup",
+  description:
+    "Términos y condiciones de uso de Inkup, el servicio de Connectattoo S.L. para que tatuadores, estudios y piercers reciban consultas completas.",
+})
 
 export default function TermsAndConditionsPage() {
   // Get current date for the "Fecha de entrada en vigor"

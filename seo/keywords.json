@@ -1,7 +1,7 @@
 {
   "_doc": "Universo de keywords de inkup.io. role: primary (la página la ataca como principal; una sola URL por keyword), secondary (la misma página la cubre), backlog (demanda comprobada sin página), watch (seguir, sin acción), discard (sin demanda o fuera de producto). es = búsquedas/mes en España; mx = México; hisp = mundo en español. Público principal: tatuadores, estudios y piercers (skill inkup-producto).",
   "source": "Mapa inicial del alta (2026-11-11) a partir de las páginas existentes. Sin volúmenes: Apify estaba en el límite mensual de la cuenta. El colector los mide en la primera ejecución con presupuesto (volumes.json) y el agente rellena es/mx/hisp/trend. · Volúmenes de Google Keyword Planner del 2026-11-14 (Apify memo23/keyword-metrics) en ES, MX, AR y CO; hisp = suma de los cuatro países medidos. Encaje con el ICP: seo/icp.md.",
-  "updated": "2026-11-23",
+  "updated": "2026-12-15",
   "keywords": [
     {
       "kw": "software para estudios de tatuaje",
@@ -519,26 +519,26 @@
     {
       "kw": "respuesta automatica whatsapp",
       "cluster": "whatsapp",
-      "url": "/blog/respuestas-rapidas-whatsapp-setup",
+      "url": "/blog/plantillas-respuestas-rapidas-whatsapp-business",
       "role": "secondary",
       "es": 480,
       "mx": 260,
       "hisp": 830,
       "cpc": null,
       "trend": null,
-      "note": "En subida. Ángulo tatuaje: plantillas reales anonimizadas (seo/icp.md). AR 0 · CO 90."
+      "note": "2026-12-15: /blog/respuestas-rapidas-whatsapp-setup se fusionó en /blog/plantillas-respuestas-rapidas-whatsapp-business (redirección 308 de next.config.mjs); sigue como secundaria de esa guía. · En subida. Ángulo tatuaje: plantillas reales anonimizadas (seo/icp.md). AR 0 · CO 90."
     },
     {
       "kw": "mensaje automatico whatsapp business",
       "cluster": "whatsapp",
-      "url": "/blog/mensaje-bienvenida-whatsapp-que-filtra",
+      "url": "/blog/plantillas-respuestas-rapidas-whatsapp-business",
       "role": "secondary",
       "es": 260,
       "mx": 260,
       "hisp": 1100,
       "cpc": null,
       "trend": null,
-      "note": "En subida en los 4 países. Ángulo tatuaje. AR 320 · CO 260."
+      "note": "2026-12-15: /blog/mensaje-bienvenida-whatsapp-que-filtra se fusionó en /blog/plantillas-respuestas-rapidas-whatsapp-business (redirección 308 de next.config.mjs); sigue como secundaria de esa guía. · En subida en los 4 países. Ángulo tatuaje. AR 320 · CO 260."
     },
     {
       "kw": "link de whatsapp para instagram",
