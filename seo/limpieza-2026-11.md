@@ -168,3 +168,12 @@ Por qué: el blog tenía 138 posts escritos para «negocios de servicios». 116 
 - Reescribir las 7 guías pilar para tatuadores, con lo útil de los posts que absorben (fase 2).
 - Tras el despliegue: enviar el sitemap en Search Console y validar «Rastreada, sin indexar» y «Página con redirección».
 - Actualizar las URLs de `seo/keywords.json` que apuntan a páginas retiradas (cuando se fusione el PR #179, que también toca ese archivo).
+
+## Fusiones de diciembre 2026 (plan página a página)
+
+Cuatro posts que competían con su guía pilar pasan a 308. El blog queda en 18 posts.
+
+- /blog/plantillas-whatsapp-por-intencion → /blog/plantillas-respuestas-rapidas-whatsapp-business
+- /blog/whatsapp-business-respuestas-rapidas-vs-asistente → /blog/plantillas-respuestas-rapidas-whatsapp-business
+- /blog/automatizar-recogida-datos-whatsapp-negocios-locales → /blog/automatizar-whatsapp-sin-api
+- /blog/preguntas-minimas-para-cualificar-clientes → /blog/como-cualificar-consultas-en-tatuajes

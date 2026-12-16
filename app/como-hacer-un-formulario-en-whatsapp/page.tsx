@@ -17,13 +17,13 @@ import postsData from "@/data/posts.json"
 export const metadata: Metadata = {
   title: "Cómo hacer un formulario en WhatsApp gratis en 5 minutos (sin programar) | Inkup",
   description:
-    "Crea un formulario en WhatsApp en menos de 10 minutos: sin código, sin web y sin coste. Filtra consultas, recoge datos y llega a cada cliente con contexto antes de responder.",
+    "Cómo hacer un formulario en WhatsApp paso a paso, en 5 minutos: sin código, sin web y sin coste. Filtra consultas, recoge datos y llega a cada cliente con contexto antes de responder.",
   keywords:
     "cómo hacer un formulario en whatsapp, formulario whatsapp, crear formulario sin código, whatsapp business, formulario online, inkup",
   openGraph: {
     title: "Cómo hacer un formulario en WhatsApp gratis en 5 minutos (sin programar) | Inkup",
     description:
-      "Crea un formulario en WhatsApp en menos de 10 minutos: sin código, sin web y sin coste. Filtra consultas, recoge datos y llega a cada cliente con contexto antes de responder.",
+      "Cómo hacer un formulario en WhatsApp paso a paso, en 5 minutos: sin código, sin web y sin coste. Filtra consultas, recoge datos y llega a cada cliente con contexto antes de responder.",
     url: "https://inkup.io/como-hacer-un-formulario-en-whatsapp",
     siteName: "Inkup",
     images: [
@@ -138,7 +138,7 @@ function StructuredData() {
     "@type": "BlogPosting",
     headline: TITLE,
     description:
-      "Crea un formulario en WhatsApp en menos de 10 minutos: sin código, sin web y sin coste. Filtra consultas, recoge datos y llega a cada cliente con contexto antes de responder.",
+      "Cómo hacer un formulario en WhatsApp paso a paso, en 5 minutos: sin código, sin web y sin coste. Filtra consultas, recoge datos y llega a cada cliente con contexto antes de responder.",
     image:
       "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/inkup%20logo%20png-59Er5aqpOGAQMr6kvchos4u9fWUp00.png",
     author: {

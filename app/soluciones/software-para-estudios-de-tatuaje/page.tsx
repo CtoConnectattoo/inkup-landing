@@ -5,6 +5,7 @@ import { StudioFormHero } from "@/components/studio-form-hero"
 import { StudioFormBenefits } from "@/components/studio-form-benefits"
 import { StudioFormSteps } from "@/components/studio-form-steps"
 import { StudioFormReviews } from "@/components/studio-form-reviews"
+import { StudioFormGuide } from "@/components/studio-form-guide"
 import { StudioFormFAQ } from "@/components/studio-form-faq"
 import { StudioFormCTA } from "@/components/studio-form-cta"
 import { studioFaq } from "@/components/studio-faq-data"
@@ -45,6 +46,7 @@ export default function SoftwareParaEstudiosDeTatuajePage() {
         <StudioFormReviews />
         <StudioFormBenefits />
         <StudioFormSteps />
+        <StudioFormGuide />
         <StudioFormFAQ />
         <StudioFormCTA />
       </main>
