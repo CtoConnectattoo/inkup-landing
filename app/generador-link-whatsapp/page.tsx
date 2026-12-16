@@ -10,7 +10,7 @@ const CANONICAL_URL = "https://inkup.io/generador-link-whatsapp"
 
 export const metadata: Metadata = pageMetadata({
   path: "/generador-link-whatsapp",
-  title: "Generador de link de WhatsApp gratis (con mensaje) | Inkup",
+  title: "Crear link de WhatsApp gratis: generador con mensaje | Inkup",
   description:
     "Crea tu link de WhatsApp gratis en 10 segundos: pon tu número, elige el mensaje y copia el enlace wa.me. Con plantilla de consulta para tatuadores.",
 })
