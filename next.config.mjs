@@ -10,6 +10,11 @@ const nextConfig = {
   // Detalle y motivo: seo/limpieza-2026-11.md
   async redirects() {
     return [
+      // Fusiones del plan SEO página a página (dic 2026): posts que competían con su guía pilar.
+      { source: '/blog/plantillas-whatsapp-por-intencion', destination: '/blog/plantillas-respuestas-rapidas-whatsapp-business', permanent: true },
+      { source: '/blog/whatsapp-business-respuestas-rapidas-vs-asistente', destination: '/blog/plantillas-respuestas-rapidas-whatsapp-business', permanent: true },
+      { source: '/blog/automatizar-recogida-datos-whatsapp-negocios-locales', destination: '/blog/automatizar-whatsapp-sin-api', permanent: true },
+      { source: '/blog/preguntas-minimas-para-cualificar-clientes', destination: '/blog/como-cualificar-consultas-en-tatuajes', permanent: true },
       { source: '/blog/agenda-manual-vs-semi-automatizada', destination: '/blog/como-evitar-reservas-fantasma', permanent: true },
       { source: '/blog/agendar-cita-de-manera-automatica', destination: '/blog/como-evitar-reservas-fantasma', permanent: true },
       { source: '/blog/agendar-citas-sin-mensajes', destination: '/blog/como-evitar-reservas-fantasma', permanent: true },
