@@ -384,14 +384,14 @@
     {
       "kw": "link de whatsapp",
       "cluster": "link-en-bio",
-      "url": null,
-      "role": "watch",
+      "url": "/generador-link-whatsapp",
+      "role": "secondary",
       "es": 720,
       "hisp": 60020,
       "cpc": null,
       "trend": null,
       "mx": 8100,
-      "note": "AR 18100 · CO 33100. Genérica: de kalmaa.io (reparto del 14 nov 2026)."
+      "note": "Generador en inkup.io por decisión de Carlos del 16 dic 2026 (cambia el reparto del 14 nov). AR 18100 · CO 33100."
     },
     {
       "kw": "automatizar mensajes instagram",
@@ -567,44 +567,44 @@
     {
       "kw": "crear link de whatsapp",
       "cluster": "link-en-bio",
-      "url": null,
-      "role": "watch",
+      "url": "/generador-link-whatsapp",
+      "role": "primary",
       "es": 260,
       "mx": 3600,
       "hisp": 14860,
       "cpc": null,
       "trend": null,
-      "note": "Generadores genéricos (walink).  AR 4400 · CO 6600. Genérica: de kalmaa.io (reparto del 14 nov 2026)."
+      "note": "Generador en inkup.io por decisión de Carlos del 16 dic 2026 (cambia el reparto del 14 nov). SERP de generadores (walink). AR 4400 · CO 6600."
     },
     {
       "kw": "consentimiento informado tatuaje",
       "cluster": "consentimiento",
-      "url": null,
-      "role": "backlog",
+      "url": "/blog/consentimiento-informado-tatuaje",
+      "role": "primary",
       "es": 40,
       "mx": 30,
       "hisp": 80,
       "cpc": null,
       "trend": null,
-      "note": "En subida. SERP: PDF de plantilla, organismos e Inkoru. Esperar a que exista la función en Inkup. AR 0 · CO 10."
+      "note": "Guía informativa publicada el 16 dic 2026 (normas de Madrid y Andalucía). La función en Inkup sigue sin existir. AR 0 · CO 10."
     },
     {
       "kw": "cuanto gana un tatuador",
       "cluster": "precio-tatuador",
-      "url": null,
-      "role": "backlog",
+      "url": "/blog/cuanto-gana-un-tatuador",
+      "role": "primary",
       "es": 70,
       "mx": 170,
       "hisp": 280,
       "cpc": null,
       "trend": null,
-      "note": "Guía de precio del tatuador (cuánto cobrar, mínimo, regateo): dolor del ICP. AR 20 · CO 20."
+      "note": "Guía publicada el 16 dic 2026 con cifras de Campus Training, Jobted y GoWork (no hay dato oficial). AR 20 · CO 20."
     },
     {
       "kw": "cuanto cobra un tatuador",
       "cluster": "precio-tatuador",
-      "url": null,
-      "role": "backlog",
+      "url": "/blog/cuanto-gana-un-tatuador",
+      "role": "secondary",
       "es": 70,
       "mx": 0,
       "hisp": 70,

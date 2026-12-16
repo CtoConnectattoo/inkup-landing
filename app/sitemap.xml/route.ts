@@ -36,6 +36,7 @@ export async function GET() {
     "/soluciones/formulario-whatsapp-tatuadores",
     "/crear-formulario-whatsapp",
     "/como-hacer-un-formulario-en-whatsapp",
+    "/generador-link-whatsapp",
     "/blog",
   ]
 
@@ -90,6 +91,7 @@ export async function GET() {
           "/precios",
           "/crear-formulario-whatsapp",
           "/como-hacer-un-formulario-en-whatsapp",
+          "/generador-link-whatsapp",
         ].includes(route)
       ) {
         routePriority = priority.primary

@@ -125,6 +125,14 @@ export function Footer() {
                       Confían en Nosotros
                     </Link>
                   </li>
+                  <li>
+                    <Link
+                      href="/generador-link-whatsapp"
+                      className="text-gray-400 hover:text-white transition-colors text-sm"
+                    >
+                      Generador de link de WhatsApp
+                    </Link>
+                  </li>
                 </ul>
               </div>
             </>
