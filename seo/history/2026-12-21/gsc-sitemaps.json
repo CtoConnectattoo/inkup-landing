@@ -1,0 +1,55 @@
+{
+  "sitemap": [
+    {
+      "path": "https://inkup.io/sitemap.xml",
+      "lastSubmitted": "2026-03-27T08:14:02.400Z",
+      "isPending": false,
+      "isSitemapsIndex": false,
+      "type": "sitemap",
+      "lastDownloaded": "2026-12-16T16:10:13.080Z",
+      "warnings": "1",
+      "errors": "0",
+      "contents": [
+        {
+          "type": "web",
+          "submitted": "38",
+          "indexed": "0"
+        }
+      ]
+    },
+    {
+      "path": "https://hi.inkup.io/static/my-sitemap.xml",
+      "lastSubmitted": "2025-06-12T09:55:19.396Z",
+      "isPending": false,
+      "isSitemapsIndex": false,
+      "type": "sitemap",
+      "lastDownloaded": "2025-06-12T09:55:21.563Z",
+      "warnings": "0",
+      "errors": "0",
+      "contents": [
+        {
+          "type": "web",
+          "submitted": "2428",
+          "indexed": "0"
+        }
+      ]
+    },
+    {
+      "path": "https://hi.inkup.io/sitemap.xml",
+      "lastSubmitted": "2025-06-07T17:01:41.679Z",
+      "isPending": false,
+      "isSitemapsIndex": false,
+      "type": "sitemap",
+      "lastDownloaded": "2026-12-20T23:02:15.525Z",
+      "warnings": "2",
+      "errors": "0",
+      "contents": [
+        {
+          "type": "web",
+          "submitted": "468",
+          "indexed": "0"
+        }
+      ]
+    }
+  ]
+}
