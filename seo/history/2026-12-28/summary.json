@@ -1,0 +1,159 @@
+{
+  "project": "inkup",
+  "date": "2026-12-28",
+  "dryRun": false,
+  "startedAt": "2026-12-28T07:33:32.395Z",
+  "maxMinutes": 25,
+  "sources": {
+    "gsc": "3197 filas consulta/página, 740 clics, 38 URLs inspeccionadas (35 indexadas)",
+    "apify": "18 SERPs; GEO aiOverview+aiMode+chatGpt+perplexity (10 preguntas); volúmenes=no toca"
+  },
+  "steps": {
+    "serp": "ok: 18 resultados en 490 s",
+    "geo.aiOverview": "ok: 10 resultados en 203 s",
+    "geo.aiMode": "ok: 10 resultados en 115 s",
+    "geo.chatGpt": "ok: 10 resultados en 276 s",
+    "geo.perplexity": "ok: 10 resultados en 115 s",
+    "gsc.credencial": "ok (JSON legible)",
+    "gsc.token": "ok",
+    "gsc.rendimiento": "ok: 3197 filas consulta/página, 740 clics, 70848 impresiones",
+    "gsc.inspeccion": "ok: 38 URLs, 35 indexadas"
+  },
+  "apifyRuns": [
+    {
+      "step": "serp",
+      "actor": "apify/google-search-scraper",
+      "id": "D6KYfZK7YB6fv2dHG",
+      "status": "SUCCEEDED",
+      "usd": 0.07655,
+      "seconds": 490,
+      "items": 18
+    },
+    {
+      "step": "geo.aiOverview",
+      "actor": "apify/google-search-scraper",
+      "id": "Bbzp5UYjJA0ecibZn",
+      "status": "SUCCEEDED",
+      "usd": 0.034050000000000004,
+      "seconds": 203,
+      "items": 10
+    },
+    {
+      "step": "geo.aiMode",
+      "actor": "apify/google-search-scraper",
+      "id": "6vt0Y8znetxI4e57c",
+      "status": "SUCCEEDED",
+      "usd": 0.06755,
+      "seconds": 115,
+      "items": 10
+    },
+    {
+      "step": "geo.chatGpt",
+      "actor": "apify/google-search-scraper",
+      "id": "dbJz4wwapAqqpbhC8",
+      "status": "SUCCEEDED",
+      "usd": 0.06755,
+      "seconds": 276,
+      "items": 10
+    },
+    {
+      "step": "geo.perplexity",
+      "actor": "apify/google-search-scraper",
+      "id": "LIbk4i9FbY0dXycIp",
+      "status": "SUCCEEDED",
+      "usd": 0.10855,
+      "seconds": 115,
+      "items": 10
+    }
+  ],
+  "estimatedCostUsd": 0.431,
+  "costUsd": 0.354,
+  "notes": [],
+  "status": "ok",
+  "problems": [],
+  "finished": true,
+  "seconds": 490,
+  "budget": {
+    "monthlyUsd": 11,
+    "spentBeforeUsd": 0.671,
+    "plannedUsd": 0.431,
+    "breakdown": {
+      "serp": 0.081,
+      "geo": 0.35,
+      "volumes": 0
+    }
+  },
+  "sitemap": {
+    "sitemaps": [
+      "https://inkup.io/sitemap.xml"
+    ],
+    "urls": 38
+  },
+  "gsc": {
+    "startDate": "2026-11-28",
+    "endDate": "2026-12-25",
+    "clicks": 740,
+    "impressions": 70848,
+    "rows": {
+      "queryPage": 3197,
+      "page": 375,
+      "country": 161
+    }
+  },
+  "indexation": {
+    "inspected": 38,
+    "indexed": 35,
+    "errors": 0
+  },
+  "brand": {
+    "geoMentions": [
+      "perplexitySearchResult: cómo cotizar un tatuaje por WhatsApp",
+      "aiOverview: software para estudios de tatuaje en España",
+      "perplexitySearchResult: qué preguntar a un cliente antes de dar precio de un tatuaje",
+      "aiModeResult: qué preguntar a un cliente antes de dar precio de un tatuaje",
+      "chatGptSearchResult: qué preguntar a un cliente antes de dar precio de un tatuaje",
+      "perplexitySearchResult: cómo cobrar anticipo o señal de un tatuaje",
+      "perplexitySearchResult: cómo dar presupuesto de un tatuaje sin perder tiempo en mensajes",
+      "aiOverview: cómo dar presupuesto de un tatuaje sin perder tiempo en mensajes",
+      "aiOverview: plantilla de respuesta automática de WhatsApp para tatuadores",
+      "perplexitySearchResult: plantilla de respuesta automática de WhatsApp para tatuadores",
+      "perplexitySearchResult: cómo poner el link de WhatsApp en Instagram siendo tatuador"
+    ],
+    "serpRanked": [
+      {
+        "query": "formulario whatsapp tatuadores",
+        "position": 1,
+        "url": "https://inkup.io/soluciones/formulario-whatsapp-tatuadores"
+      },
+      {
+        "query": "crear formulario whatsapp",
+        "position": 9,
+        "url": "https://inkup.io/como-hacer-un-formulario-en-whatsapp"
+      },
+      {
+        "query": "plantillas respuestas rapidas whatsapp business",
+        "position": 1,
+        "url": "https://inkup.io/blog/plantillas-respuestas-rapidas-whatsapp-business"
+      },
+      {
+        "query": "automatizar whatsapp sin api",
+        "position": 1,
+        "url": "https://inkup.io/blog/automatizar-whatsapp-sin-api"
+      },
+      {
+        "query": "cuanto gana un tatuador",
+        "position": 5,
+        "url": "https://inkup.io/blog/cuanto-gana-un-tatuador"
+      }
+    ],
+    "aiOverviewMentions": [
+      "formulario whatsapp tatuadores",
+      "crear formulario whatsapp",
+      "software para estudios de tatuaje",
+      "como hacer un formulario en whatsapp",
+      "plantillas respuestas rapidas whatsapp business",
+      "etiquetas whatsapp business",
+      "automatizar whatsapp sin api"
+    ]
+  }
+}
